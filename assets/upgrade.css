@@ -54,7 +54,7 @@ html[lang=bn] .home-page h1,html[lang=bn] .home-page h2,html[lang=bn] .home-page
 .home-page .stats{margin-top:-30px;z-index:1;padding-inline:clamp(16px,4vw,44px)}
 .home-page .stats .w{max-width:1110px;padding:0;grid-template-columns:repeat(6,minmax(0,1fr));border-radius:17px;box-shadow:0 12px 28px #123b5015;background:var(--line)}
 .home-page .stat{padding:18px 9px}.home-page .stat b{font-family:system-ui,sans-serif;font-size:clamp(18px,2vw,27px);font-weight:800;color:var(--acc);white-space:nowrap}
-.home-page .stat:nth-child(2) b{color:#C48332}.home-page .stat span{font-size:12px;line-height:1.35;display:block}
+.home-page .stat:nth-child(2) b{color:#C48332}.home-page .stat>span{font-size:12px;line-height:1.35;display:block}
 .home-page .quick-access{padding-block:20px 5px;gap:12px}
 .home-page .quick-access a{display:flex;justify-content:center;align-items:center;gap:9px;text-align:left;border-top:1px solid var(--line);border-left:3px solid #2E9C94;padding:12px 10px;box-shadow:none}
 .home-page .quick-access a:nth-child(2){border-left-color:#5887BE}.home-page .quick-access a:nth-child(3){border-left-color:#8D78B7}.home-page .quick-access a:nth-child(4){border-left-color:#D8A34F}
@@ -71,7 +71,7 @@ html[lang=bn] .home-page h1,html[lang=bn] .home-page h2,html[lang=bn] .home-page
 .home-page #care .expertise-grid .expertise-card .expertise-link{grid-column:1/-1;margin:8px 0 0!important;padding:0!important;justify-self:start;color:var(--acc)!important;font-weight:750;border:0;background:transparent!important}
 .home-page #trust{padding:24px!important;margin-top:26px;border:1px solid var(--line);border-radius:22px;background:color-mix(in srgb,var(--card) 80%,#7FCAC0 20%)!important}
 .home-page #trust .section-heading{max-width:800px;margin:0 auto 14px;text-align:center}
-.home-page #trust .section-heading p{margin:3px 0 8px}
+.home-page #trust .section-heading p{margin:3px 0 8px}.home-page #trust .section-heading .eyebrow{color:var(--acc)}
 .home-page #trust .trust-grid-new{gap:var(--cms-gap,16px)!important}
 .home-page #trust .trust-card-new{padding:15px!important;text-align:left!important;display:grid!important;grid-template-columns:var(--cms-trust-icon,46px) minmax(0,1fr);column-gap:12px;align-items:center;min-height:0!important;background:var(--card)!important;border:1px solid var(--line)!important;border-radius:var(--cms-radius,16px)!important}
 .home-page #trust .trust-icon-new{width:var(--cms-trust-icon,46px)!important;height:var(--cms-trust-icon,46px)!important;margin:0!important;font-size:23px!important;grid-column:1;grid-row:1}
