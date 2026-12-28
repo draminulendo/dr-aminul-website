@@ -40,3 +40,16 @@
 .chart-download img{width:100%;max-height:300px;object-fit:contain;border-radius:9px}
 .chart-download a{display:inline-block;margin:8px 8px 0 0;background:#116c74;color:white;border-radius:9px;padding:10px 15px;text-decoration:none}
 @media(max-width:650px){#book>.grid,.chart-download{grid-template-columns:1fr!important}#book .ch{padding:16px!important}#faq{padding:16px!important}.article-cover{height:125px!important}}
+
+/* Keep WhatsApp above the mobile appointment dock, including the safe area. */
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:10000;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#25D366;color:#fff;box-shadow:0 5px 18px rgba(0,0,0,.25);text-decoration:none;box-sizing:border-box;isolation:isolate}
+.wa-float svg{width:30px;height:30px;display:block;fill:#fff}
+.mobile-appointment-bar{display:none}
+@media(max-width:760px){
+ .mobile-appointment-bar{position:fixed;z-index:9998;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1.2fr 1.2fr;gap:5px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:var(--card,#fff);border-top:1px solid var(--line,#dce7ef);box-shadow:0 -6px 22px rgba(0,0,0,.12)}
+ .mobile-appointment-bar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:45px;border-radius:10px;border:1px solid var(--line,#dce7ef);font-size:13px;font-weight:750;text-decoration:none;color:var(--acc,#087b83)}
+ .mobile-appointment-bar a.book-action{background:var(--acc,#087b83);color:#fff;border-color:var(--acc,#087b83)}
+ body:has(.mobile-appointment-bar){padding-bottom:calc(75px + env(safe-area-inset-bottom,0px))!important}
+ .wa-float{right:14px;bottom:calc(82px + env(safe-area-inset-bottom,0px));width:54px;height:54px}
+ body:not(:has(.mobile-appointment-bar)) .wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+}
