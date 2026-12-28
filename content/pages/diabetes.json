@@ -1091,6 +1091,150 @@
       "label": "চেম্বার",
       "kind": "text",
       "value": "চেম্বার"
+    },
+    {
+      "id": "edit-167",
+      "label": "Prepare for your visit",
+      "kind": "text",
+      "value": "Prepare for your visit"
+    },
+    {
+      "id": "edit-168",
+      "label": "চিকিৎসকের পরামর্শের প্রস্তুতি",
+      "kind": "text",
+      "value": "চিকিৎসকের পরামর্শের প্রস্তুতি"
+    },
+    {
+      "id": "edit-169",
+      "label": "Glucose records",
+      "kind": "text",
+      "value": "Glucose records"
+    },
+    {
+      "id": "edit-170",
+      "label": "সুগারের রেকর্ড",
+      "kind": "text",
+      "value": "সুগারের রেকর্ড"
+    },
+    {
+      "id": "edit-171",
+      "label": "Medicine list",
+      "kind": "text",
+      "value": "Medicine list"
+    },
+    {
+      "id": "edit-172",
+      "label": "ওষুধের তালিকা",
+      "kind": "text",
+      "value": "ওষুধের তালিকা"
+    },
+    {
+      "id": "edit-173",
+      "label": "Complication checks",
+      "kind": "text",
+      "value": "Complication checks"
+    },
+    {
+      "id": "edit-174",
+      "label": "জটিলতা মূল্যায়ন",
+      "kind": "text",
+      "value": "জটিলতা মূল্যায়ন"
+    },
+    {
+      "id": "edit-175",
+      "label": "Bring available information to your visit. Assessment is tailored to your c",
+      "kind": "text",
+      "value": "Bring available information to your visit. Assessment is tailored to your condition; not everyone needs the same tests."
+    },
+    {
+      "id": "edit-176",
+      "label": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; স",
+      "kind": "text",
+      "value": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; সবার একই পরীক্ষা প্রয়োজন হয় না।"
+    },
+    {
+      "id": "edit-177",
+      "label": "More patient information",
+      "kind": "text",
+      "value": "More patient information"
+    },
+    {
+      "id": "edit-178",
+      "label": "আরও রোগীবান্ধব তথ্য",
+      "kind": "text",
+      "value": "আরও রোগীবান্ধব তথ্য"
+    },
+    {
+      "id": "edit-179",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-180",
+      "label": "স্বাস্থ্য আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্য আর্টিকেল"
+    },
+    {
+      "id": "edit-181",
+      "label": "Download patient resources",
+      "kind": "text",
+      "value": "Download patient resources"
+    },
+    {
+      "id": "edit-182",
+      "label": "রোগীর রিসোর্স ডাউনলোড",
+      "kind": "text",
+      "value": "রোগীর রিসোর্স ডাউনলোড"
+    },
+    {
+      "id": "edit-183",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-184",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    },
+    {
+      "id": "edit-185",
+      "label": "Clinical illustration: food",
+      "kind": "image",
+      "value": "assets/clinical/food.webp"
+    },
+    {
+      "id": "edit-186",
+      "label": "Clinical illustration: cell",
+      "kind": "image",
+      "value": "assets/clinical/cell.webp"
+    },
+    {
+      "id": "edit-187",
+      "label": "Clinical illustration: glucose",
+      "kind": "image",
+      "value": "assets/clinical/glucose.webp"
+    },
+    {
+      "id": "edit-188",
+      "label": "Clinical illustration: blood",
+      "kind": "image",
+      "value": "assets/clinical/blood.webp"
+    },
+    {
+      "id": "edit-189",
+      "label": "Clinical illustration: pressure",
+      "kind": "image",
+      "value": "assets/clinical/pressure.webp"
+    },
+    {
+      "id": "edit-190",
+      "label": "Clinical illustration: screen",
+      "kind": "image",
+      "value": "assets/clinical/screen.webp"
     }
   ]
 }

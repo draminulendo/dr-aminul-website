@@ -16,7 +16,7 @@
       "id": "edit-003",
       "label": "Conditions",
       "kind": "text",
-      "value": "Conditions"
+      "value": "Expertise"
     },
     {
       "id": "edit-004",
@@ -190,13 +190,13 @@
       "id": "edit-031",
       "label": "Happy patients",
       "kind": "text",
-      "value": "Happy patients"
+      "value": "Patients seen"
     },
     {
       "id": "edit-032",
       "label": "সন্তুষ্ট রোগী",
       "kind": "text",
-      "value": "সন্তুষ্ট রোগী"
+      "value": "চিকিৎসাসেবা প্রাপ্ত রোগী"
     },
     {
       "id": "edit-033",
@@ -1361,6 +1361,330 @@
       "label": "চেম্বার",
       "kind": "text",
       "value": "চেম্বার"
+    },
+    {
+      "id": "edit-222",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-223",
+      "label": "স্বাস্থ্যবিষয়ক আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্যবিষয়ক আর্টিকেল"
+    },
+    {
+      "id": "edit-224",
+      "label": "Diabetic foot care: a daily routine",
+      "kind": "text",
+      "value": "Diabetic foot care: a daily routine"
+    },
+    {
+      "id": "edit-225",
+      "label": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস",
+      "kind": "text",
+      "value": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস"
+    },
+    {
+      "id": "edit-226",
+      "label": "Practical foot checks and habits to help protect your feet.",
+      "kind": "text",
+      "value": "Practical foot checks and habits to help protect your feet."
+    },
+    {
+      "id": "edit-227",
+      "label": "পায়ের সুরক্ষায় সহজ দৈনিক অভ্যাস।",
+      "kind": "text",
+      "value": "পায়ের সুরক্ষায় সহজ দৈনিক অভ্যাস।"
+    },
+    {
+      "id": "edit-228",
+      "label": "Read article →",
+      "kind": "text",
+      "value": "Read article →"
+    },
+    {
+      "id": "edit-229",
+      "label": "আরও পড়ুন →",
+      "kind": "text",
+      "value": "আরও পড়ুন →"
+    },
+    {
+      "id": "edit-230",
+      "label": "When to take thyroid medicine",
+      "kind": "text",
+      "value": "When to take thyroid medicine"
+    },
+    {
+      "id": "edit-231",
+      "label": "থাইরয়েডের ওষুধ কখন খাবেন?",
+      "kind": "text",
+      "value": "থাইরয়েডের ওষুধ কখন খাবেন?"
+    },
+    {
+      "id": "edit-232",
+      "label": "A practical guide to taking prescribed levothyroxine consistently.",
+      "kind": "text",
+      "value": "A practical guide to taking prescribed levothyroxine consistently."
+    },
+    {
+      "id": "edit-233",
+      "label": "লেভোথাইরক্সিন নিয়মিত ও সঠিকভাবে গ্রহণের সহজ নির্দেশনা।",
+      "kind": "text",
+      "value": "লেভোথাইরক্সিন নিয়মিত ও সঠিকভাবে গ্রহণের সহজ নির্দেশনা।"
+    },
+    {
+      "id": "edit-234",
+      "label": "Read article →",
+      "kind": "text",
+      "value": "Read article →"
+    },
+    {
+      "id": "edit-235",
+      "label": "আরও পড়ুন →",
+      "kind": "text",
+      "value": "আরও পড়ুন →"
+    },
+    {
+      "id": "edit-236",
+      "label": "Vitamin D: facts and common myths",
+      "kind": "text",
+      "value": "Vitamin D: facts and common myths"
+    },
+    {
+      "id": "edit-237",
+      "label": "ভিটামিন ডি: তথ্য ও ভুল ধারণা",
+      "kind": "text",
+      "value": "ভিটামিন ডি: তথ্য ও ভুল ধারণা"
+    },
+    {
+      "id": "edit-238",
+      "label": "Understand what vitamin D does and why more is not always better.",
+      "kind": "text",
+      "value": "Understand what vitamin D does and why more is not always better."
+    },
+    {
+      "id": "edit-239",
+      "label": "ভিটামিন ডির ভূমিকা এবং অতিরিক্ত সেবনের ঝুঁকি জানুন।",
+      "kind": "text",
+      "value": "ভিটামিন ডির ভূমিকা এবং অতিরিক্ত সেবনের ঝুঁকি জানুন।"
+    },
+    {
+      "id": "edit-240",
+      "label": "Read article →",
+      "kind": "text",
+      "value": "Read article →"
+    },
+    {
+      "id": "edit-241",
+      "label": "আরও পড়ুন →",
+      "kind": "text",
+      "value": "আরও পড়ুন →"
+    },
+    {
+      "id": "edit-242",
+      "label": "View all health articles",
+      "kind": "text",
+      "value": "View all health articles"
+    },
+    {
+      "id": "edit-243",
+      "label": "সব আর্টিকেল দেখুন",
+      "kind": "text",
+      "value": "সব আর্টিকেল দেখুন"
+    },
+    {
+      "id": "edit-244",
+      "label": "Patient resources",
+      "kind": "text",
+      "value": "Patient resources"
+    },
+    {
+      "id": "edit-245",
+      "label": "রোগীর প্রয়োজনীয় রিসোর্স",
+      "kind": "text",
+      "value": "রোগীর প্রয়োজনীয় রিসোর্স"
+    },
+    {
+      "id": "edit-246",
+      "label": "Glucose diary",
+      "kind": "text",
+      "value": "Glucose diary"
+    },
+    {
+      "id": "edit-247",
+      "label": "ব্লাড সুগার ডায়েরি",
+      "kind": "text",
+      "value": "ব্লাড সুগার ডায়েরি"
+    },
+    {
+      "id": "edit-248",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-249",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-250",
+      "label": "Blood pressure log",
+      "kind": "text",
+      "value": "Blood pressure log"
+    },
+    {
+      "id": "edit-251",
+      "label": "রক্তচাপ রেকর্ড চার্ট",
+      "kind": "text",
+      "value": "রক্তচাপ রেকর্ড চার্ট"
+    },
+    {
+      "id": "edit-252",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-253",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-254",
+      "label": "Diabetes follow-up checklist",
+      "kind": "text",
+      "value": "Diabetes follow-up checklist"
+    },
+    {
+      "id": "edit-255",
+      "label": "ডায়াবেটিস ফলোআপ চেকলিস্ট",
+      "kind": "text",
+      "value": "ডায়াবেটিস ফলোআপ চেকলিস্ট"
+    },
+    {
+      "id": "edit-256",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-257",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-258",
+      "label": "Balanced meal guide",
+      "kind": "text",
+      "value": "Balanced meal guide"
+    },
+    {
+      "id": "edit-259",
+      "label": "সুষম খাবারের গাইড",
+      "kind": "text",
+      "value": "সুষম খাবারের গাইড"
+    },
+    {
+      "id": "edit-260",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-261",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-262",
+      "label": "Consultation preparation",
+      "kind": "text",
+      "value": "Consultation preparation"
+    },
+    {
+      "id": "edit-263",
+      "label": "ডাক্তার দেখানোর প্রস্তুতি",
+      "kind": "text",
+      "value": "ডাক্তার দেখানোর প্রস্তুতি"
+    },
+    {
+      "id": "edit-264",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-265",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-266",
+      "label": "Foot care handout",
+      "kind": "text",
+      "value": "Foot care handout"
+    },
+    {
+      "id": "edit-267",
+      "label": "পায়ের যত্নের নির্দেশিকা",
+      "kind": "text",
+      "value": "পায়ের যত্নের নির্দেশিকা"
+    },
+    {
+      "id": "edit-268",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-269",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-270",
+      "label": "Browse all resources",
+      "kind": "text",
+      "value": "Browse all resources"
+    },
+    {
+      "id": "edit-271",
+      "label": "সকল রিসোর্স দেখুন",
+      "kind": "text",
+      "value": "সকল রিসোর্স দেখুন"
+    },
+    {
+      "id": "edit-272",
+      "label": "ডায়াবেটিস, থাইরয়েড, হরমোন ও বিপাকীয় রোগের বিশেষজ্ঞ চিকিৎসা।",
+      "kind": "text",
+      "value": "ডায়াবেটিস, থাইরয়েড, হরমোন ও বিপাকীয় রোগের বিশেষজ্ঞ চিকিৎসা।"
+    },
+    {
+      "id": "edit-273",
+      "label": "রোগীর জন্য স্বাস্থ্যশিক্ষা",
+      "kind": "text",
+      "value": "রোগীর জন্য স্বাস্থ্যশিক্ষা"
+    },
+    {
+      "id": "edit-274",
+      "label": "বিশেষজ্ঞতা",
+      "kind": "text",
+      "value": "বিশেষজ্ঞতা"
+    },
+    {
+      "id": "edit-275",
+      "label": "প্রশ্নোত্তর",
+      "kind": "text",
+      "value": "প্রশ্নোত্তর"
     }
   ]
 }

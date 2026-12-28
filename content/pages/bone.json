@@ -995,6 +995,150 @@
       "label": "চেম্বার",
       "kind": "text",
       "value": "চেম্বার"
+    },
+    {
+      "id": "edit-151",
+      "label": "Prepare for your visit",
+      "kind": "text",
+      "value": "Prepare for your visit"
+    },
+    {
+      "id": "edit-152",
+      "label": "চিকিৎসকের পরামর্শের প্রস্তুতি",
+      "kind": "text",
+      "value": "চিকিৎসকের পরামর্শের প্রস্তুতি"
+    },
+    {
+      "id": "edit-153",
+      "label": "Fracture history",
+      "kind": "text",
+      "value": "Fracture history"
+    },
+    {
+      "id": "edit-154",
+      "label": "হাড় ভাঙার ইতিহাস",
+      "kind": "text",
+      "value": "হাড় ভাঙার ইতিহাস"
+    },
+    {
+      "id": "edit-155",
+      "label": "Bone reports",
+      "kind": "text",
+      "value": "Bone reports"
+    },
+    {
+      "id": "edit-156",
+      "label": "হাড়ের রিপোর্ট",
+      "kind": "text",
+      "value": "হাড়ের রিপোর্ট"
+    },
+    {
+      "id": "edit-157",
+      "label": "Risk assessment",
+      "kind": "text",
+      "value": "Risk assessment"
+    },
+    {
+      "id": "edit-158",
+      "label": "ঝুঁকি মূল্যায়ন",
+      "kind": "text",
+      "value": "ঝুঁকি মূল্যায়ন"
+    },
+    {
+      "id": "edit-159",
+      "label": "Bring available information to your visit. Assessment is tailored to your c",
+      "kind": "text",
+      "value": "Bring available information to your visit. Assessment is tailored to your condition; not everyone needs the same tests."
+    },
+    {
+      "id": "edit-160",
+      "label": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; স",
+      "kind": "text",
+      "value": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; সবার একই পরীক্ষা প্রয়োজন হয় না।"
+    },
+    {
+      "id": "edit-161",
+      "label": "More patient information",
+      "kind": "text",
+      "value": "More patient information"
+    },
+    {
+      "id": "edit-162",
+      "label": "আরও রোগীবান্ধব তথ্য",
+      "kind": "text",
+      "value": "আরও রোগীবান্ধব তথ্য"
+    },
+    {
+      "id": "edit-163",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-164",
+      "label": "স্বাস্থ্য আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্য আর্টিকেল"
+    },
+    {
+      "id": "edit-165",
+      "label": "Download patient resources",
+      "kind": "text",
+      "value": "Download patient resources"
+    },
+    {
+      "id": "edit-166",
+      "label": "রোগীর রিসোর্স ডাউনলোড",
+      "kind": "text",
+      "value": "রোগীর রিসোর্স ডাউনলোড"
+    },
+    {
+      "id": "edit-167",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-168",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    },
+    {
+      "id": "edit-169",
+      "label": "Clinical illustration: remodel",
+      "kind": "image",
+      "value": "assets/clinical/remodel.webp"
+    },
+    {
+      "id": "edit-170",
+      "label": "Clinical illustration: bone",
+      "kind": "image",
+      "value": "assets/clinical/bone.webp"
+    },
+    {
+      "id": "edit-171",
+      "label": "Clinical illustration: weakbone",
+      "kind": "image",
+      "value": "assets/clinical/weakbone.webp"
+    },
+    {
+      "id": "edit-172",
+      "label": "Clinical illustration: fracture",
+      "kind": "image",
+      "value": "assets/clinical/fracture.webp"
+    },
+    {
+      "id": "edit-173",
+      "label": "Clinical illustration: dxa",
+      "kind": "image",
+      "value": "assets/clinical/dxa.webp"
+    },
+    {
+      "id": "edit-174",
+      "label": "Clinical illustration: fall",
+      "kind": "image",
+      "value": "assets/clinical/fall.webp"
     }
   ]
 }

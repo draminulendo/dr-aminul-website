@@ -1,0 +1,184 @@
+{
+  "items": [
+    {
+      "id": "edit-001",
+      "label": "Home",
+      "kind": "text",
+      "value": "Home"
+    },
+    {
+      "id": "edit-002",
+      "label": "হোম",
+      "kind": "text",
+      "value": "হোম"
+    },
+    {
+      "id": "edit-003",
+      "label": "Diabetic foot care: a daily routine",
+      "kind": "text",
+      "value": "Diabetic foot care: a daily routine"
+    },
+    {
+      "id": "edit-004",
+      "label": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস",
+      "kind": "text",
+      "value": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস"
+    },
+    {
+      "id": "edit-005",
+      "label": "Diabetic foot care: a daily routine",
+      "kind": "text",
+      "value": "Diabetic foot care: a daily routine"
+    },
+    {
+      "id": "edit-006",
+      "label": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস",
+      "kind": "text",
+      "value": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস"
+    },
+    {
+      "id": "edit-007",
+      "label": "Practical foot checks and habits to help protect your feet.",
+      "kind": "text",
+      "value": "Practical foot checks and habits to help protect your feet."
+    },
+    {
+      "id": "edit-008",
+      "label": "পায়ের সুরক্ষায় সহজ দৈনিক অভ্যাস।",
+      "kind": "text",
+      "value": "পায়ের সুরক্ষায় সহজ দৈনিক অভ্যাস।"
+    },
+    {
+      "id": "edit-009",
+      "label": "Check your feet every day",
+      "kind": "text",
+      "value": "Check your feet every day"
+    },
+    {
+      "id": "edit-010",
+      "label": "প্রতিদিন পা পরীক্ষা করুন",
+      "kind": "text",
+      "value": "প্রতিদিন পা পরীক্ষা করুন"
+    },
+    {
+      "id": "edit-011",
+      "label": "Look at the soles, heels and between toes for blisters, wounds, redness or ",
+      "kind": "text",
+      "value": "Look at the soles, heels and between toes for blisters, wounds, redness or swelling. Use a mirror or ask someone to help."
+    },
+    {
+      "id": "edit-012",
+      "label": "পায়ের তলা, গোড়ালি ও আঙুলের ফাঁকে ফোসকা, ক্ষত, লালচে ভাব বা ফোলা আছে কি না",
+      "kind": "text",
+      "value": "পায়ের তলা, গোড়ালি ও আঙুলের ফাঁকে ফোসকা, ক্ষত, লালচে ভাব বা ফোলা আছে কি না দেখুন। প্রয়োজনে আয়না বা অন্যের সাহায্য নিন।"
+    },
+    {
+      "id": "edit-013",
+      "label": "Protect your feet",
+      "kind": "text",
+      "value": "Protect your feet"
+    },
+    {
+      "id": "edit-014",
+      "label": "পা সুরক্ষিত রাখুন",
+      "kind": "text",
+      "value": "পা সুরক্ষিত রাখুন"
+    },
+    {
+      "id": "edit-015",
+      "label": "Wear well-fitting footwear even indoors. Keep feet clean and dry, particula",
+      "kind": "text",
+      "value": "Wear well-fitting footwear even indoors. Keep feet clean and dry, particularly between toes. Do not cut corns or calluses yourself."
+    },
+    {
+      "id": "edit-016",
+      "label": "ঘরের মধ্যেও আরামদায়ক জুতা বা স্যান্ডেল পরুন। পা পরিষ্কার ও শুকনো রাখুন, বি",
+      "kind": "text",
+      "value": "ঘরের মধ্যেও আরামদায়ক জুতা বা স্যান্ডেল পরুন। পা পরিষ্কার ও শুকনো রাখুন, বিশেষ করে আঙুলের ফাঁকে। নিজে কড়া বা শক্ত চামড়া কাটবেন না।"
+    },
+    {
+      "id": "edit-017",
+      "label": "Know when to seek care",
+      "kind": "text",
+      "value": "Know when to seek care"
+    },
+    {
+      "id": "edit-018",
+      "label": "কখন চিকিৎসা নেবেন",
+      "kind": "text",
+      "value": "কখন চিকিৎসা নেবেন"
+    },
+    {
+      "id": "edit-019",
+      "label": "A new wound, spreading redness, discharge, blackened skin or fever with a f",
+      "kind": "text",
+      "value": "A new wound, spreading redness, discharge, blackened skin or fever with a foot problem needs prompt medical assessment. Do not wait for pain."
+    },
+    {
+      "id": "edit-020",
+      "label": "নতুন ক্ষত, ছড়িয়ে পড়া লালচে ভাব, পুঁজ, কালো হয়ে যাওয়া চামড়া বা পায়ের ",
+      "kind": "text",
+      "value": "নতুন ক্ষত, ছড়িয়ে পড়া লালচে ভাব, পুঁজ, কালো হয়ে যাওয়া চামড়া বা পায়ের সমস্যার সঙ্গে জ্বর হলে দ্রুত চিকিৎসা নিন। ব্যথা হওয়ার অপেক্ষা করবেন না।"
+    },
+    {
+      "id": "edit-021",
+      "label": "Reference",
+      "kind": "text",
+      "value": "Reference"
+    },
+    {
+      "id": "edit-022",
+      "label": "রেফারেন্স",
+      "kind": "text",
+      "value": "রেফারেন্স"
+    },
+    {
+      "id": "edit-023",
+      "label": "General education. Discuss individual decisions with your clinician.",
+      "kind": "text",
+      "value": "General education. Discuss individual decisions with your clinician."
+    },
+    {
+      "id": "edit-024",
+      "label": "সাধারণ স্বাস্থ্যতথ্য। ব্যক্তিগত সিদ্ধান্ত চিকিৎসকের সঙ্গে আলোচনা করুন।",
+      "kind": "text",
+      "value": "সাধারণ স্বাস্থ্যতথ্য। ব্যক্তিগত সিদ্ধান্ত চিকিৎসকের সঙ্গে আলোচনা করুন।"
+    },
+    {
+      "id": "edit-025",
+      "label": "All articles",
+      "kind": "text",
+      "value": "All articles"
+    },
+    {
+      "id": "edit-026",
+      "label": "সব আর্টিকেল",
+      "kind": "text",
+      "value": "সব আর্টিকেল"
+    },
+    {
+      "id": "edit-027",
+      "label": "Related condition",
+      "kind": "text",
+      "value": "Related condition"
+    },
+    {
+      "id": "edit-028",
+      "label": "সংশ্লিষ্ট রোগ",
+      "kind": "text",
+      "value": "সংশ্লিষ্ট রোগ"
+    },
+    {
+      "id": "edit-029",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-030",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    }
+  ]
+}

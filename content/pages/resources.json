@@ -1,0 +1,196 @@
+{
+  "items": [
+    {
+      "id": "edit-001",
+      "label": "Home",
+      "kind": "text",
+      "value": "Home"
+    },
+    {
+      "id": "edit-002",
+      "label": "হোম",
+      "kind": "text",
+      "value": "হোম"
+    },
+    {
+      "id": "edit-003",
+      "label": "Patient resources",
+      "kind": "text",
+      "value": "Patient resources"
+    },
+    {
+      "id": "edit-004",
+      "label": "রোগীর প্রয়োজনীয় রিসোর্স",
+      "kind": "text",
+      "value": "রোগীর প্রয়োজনীয় রিসোর্স"
+    },
+    {
+      "id": "edit-005",
+      "label": "Patient resources",
+      "kind": "text",
+      "value": "Patient resources"
+    },
+    {
+      "id": "edit-006",
+      "label": "রোগীর প্রয়োজনীয় রিসোর্স",
+      "kind": "text",
+      "value": "রোগীর প্রয়োজনীয় রিসোর্স"
+    },
+    {
+      "id": "edit-007",
+      "label": "Download and print these guides. Keep completed records with you and bring ",
+      "kind": "text",
+      "value": "Download and print these guides. Keep completed records with you and bring them to appointments. The website does not collect your records."
+    },
+    {
+      "id": "edit-008",
+      "label": "নির্দেশিকাগুলো ডাউনলোড ও প্রিন্ট করুন। পূরণ করা রেকর্ড নিজের কাছে রাখুন ও চ",
+      "kind": "text",
+      "value": "নির্দেশিকাগুলো ডাউনলোড ও প্রিন্ট করুন। পূরণ করা রেকর্ড নিজের কাছে রাখুন ও চিকিৎসকের কাছে নিয়ে আসুন। ওয়েবসাইট আপনার রেকর্ড সংগ্রহ করে না।"
+    },
+    {
+      "id": "edit-009",
+      "label": "Glucose diary",
+      "kind": "text",
+      "value": "Glucose diary"
+    },
+    {
+      "id": "edit-010",
+      "label": "ব্লাড সুগার ডায়েরি",
+      "kind": "text",
+      "value": "ব্লাড সুগার ডায়েরি"
+    },
+    {
+      "id": "edit-011",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-012",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-013",
+      "label": "Blood pressure log",
+      "kind": "text",
+      "value": "Blood pressure log"
+    },
+    {
+      "id": "edit-014",
+      "label": "রক্তচাপ রেকর্ড চার্ট",
+      "kind": "text",
+      "value": "রক্তচাপ রেকর্ড চার্ট"
+    },
+    {
+      "id": "edit-015",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-016",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-017",
+      "label": "Diabetes follow-up checklist",
+      "kind": "text",
+      "value": "Diabetes follow-up checklist"
+    },
+    {
+      "id": "edit-018",
+      "label": "ডায়াবেটিস ফলোআপ চেকলিস্ট",
+      "kind": "text",
+      "value": "ডায়াবেটিস ফলোআপ চেকলিস্ট"
+    },
+    {
+      "id": "edit-019",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-020",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-021",
+      "label": "Balanced meal guide",
+      "kind": "text",
+      "value": "Balanced meal guide"
+    },
+    {
+      "id": "edit-022",
+      "label": "সুষম খাবারের গাইড",
+      "kind": "text",
+      "value": "সুষম খাবারের গাইড"
+    },
+    {
+      "id": "edit-023",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-024",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-025",
+      "label": "Consultation preparation",
+      "kind": "text",
+      "value": "Consultation preparation"
+    },
+    {
+      "id": "edit-026",
+      "label": "ডাক্তার দেখানোর প্রস্তুতি",
+      "kind": "text",
+      "value": "ডাক্তার দেখানোর প্রস্তুতি"
+    },
+    {
+      "id": "edit-027",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-028",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    },
+    {
+      "id": "edit-029",
+      "label": "Foot care handout",
+      "kind": "text",
+      "value": "Foot care handout"
+    },
+    {
+      "id": "edit-030",
+      "label": "পায়ের যত্নের নির্দেশিকা",
+      "kind": "text",
+      "value": "পায়ের যত্নের নির্দেশিকা"
+    },
+    {
+      "id": "edit-031",
+      "label": "Download PDF",
+      "kind": "text",
+      "value": "Download PDF"
+    },
+    {
+      "id": "edit-032",
+      "label": "PDF ডাউনলোড করুন",
+      "kind": "text",
+      "value": "PDF ডাউনলোড করুন"
+    }
+  ]
+}

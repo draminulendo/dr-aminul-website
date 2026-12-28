@@ -1055,6 +1055,150 @@
       "label": "চেম্বার",
       "kind": "text",
       "value": "চেম্বার"
+    },
+    {
+      "id": "edit-161",
+      "label": "Prepare for your visit",
+      "kind": "text",
+      "value": "Prepare for your visit"
+    },
+    {
+      "id": "edit-162",
+      "label": "চিকিৎসকের পরামর্শের প্রস্তুতি",
+      "kind": "text",
+      "value": "চিকিৎসকের পরামর্শের প্রস্তুতি"
+    },
+    {
+      "id": "edit-163",
+      "label": "Thyroid reports",
+      "kind": "text",
+      "value": "Thyroid reports"
+    },
+    {
+      "id": "edit-164",
+      "label": "থাইরয়েড রিপোর্ট",
+      "kind": "text",
+      "value": "থাইরয়েড রিপোর্ট"
+    },
+    {
+      "id": "edit-165",
+      "label": "Medicine timing",
+      "kind": "text",
+      "value": "Medicine timing"
+    },
+    {
+      "id": "edit-166",
+      "label": "ওষুধের সময়",
+      "kind": "text",
+      "value": "ওষুধের সময়"
+    },
+    {
+      "id": "edit-167",
+      "label": "Symptoms & follow-up",
+      "kind": "text",
+      "value": "Symptoms & follow-up"
+    },
+    {
+      "id": "edit-168",
+      "label": "লক্ষণ ও ফলোআপ",
+      "kind": "text",
+      "value": "লক্ষণ ও ফলোআপ"
+    },
+    {
+      "id": "edit-169",
+      "label": "Bring available information to your visit. Assessment is tailored to your c",
+      "kind": "text",
+      "value": "Bring available information to your visit. Assessment is tailored to your condition; not everyone needs the same tests."
+    },
+    {
+      "id": "edit-170",
+      "label": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; স",
+      "kind": "text",
+      "value": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; সবার একই পরীক্ষা প্রয়োজন হয় না।"
+    },
+    {
+      "id": "edit-171",
+      "label": "More patient information",
+      "kind": "text",
+      "value": "More patient information"
+    },
+    {
+      "id": "edit-172",
+      "label": "আরও রোগীবান্ধব তথ্য",
+      "kind": "text",
+      "value": "আরও রোগীবান্ধব তথ্য"
+    },
+    {
+      "id": "edit-173",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-174",
+      "label": "স্বাস্থ্য আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্য আর্টিকেল"
+    },
+    {
+      "id": "edit-175",
+      "label": "Download patient resources",
+      "kind": "text",
+      "value": "Download patient resources"
+    },
+    {
+      "id": "edit-176",
+      "label": "রোগীর রিসোর্স ডাউনলোড",
+      "kind": "text",
+      "value": "রোগীর রিসোর্স ডাউনলোড"
+    },
+    {
+      "id": "edit-177",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-178",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    },
+    {
+      "id": "edit-179",
+      "label": "Clinical illustration: brain",
+      "kind": "image",
+      "value": "assets/clinical/brain.webp"
+    },
+    {
+      "id": "edit-180",
+      "label": "Clinical illustration: thyroid",
+      "kind": "image",
+      "value": "assets/clinical/thyroid.webp"
+    },
+    {
+      "id": "edit-181",
+      "label": "Clinical illustration: feedback",
+      "kind": "image",
+      "value": "assets/clinical/feedback.webp"
+    },
+    {
+      "id": "edit-182",
+      "label": "Clinical illustration: thyroidlow",
+      "kind": "image",
+      "value": "assets/clinical/thyroidlow.webp"
+    },
+    {
+      "id": "edit-183",
+      "label": "Clinical illustration: thyroidhigh",
+      "kind": "image",
+      "value": "assets/clinical/thyroidhigh.webp"
+    },
+    {
+      "id": "edit-184",
+      "label": "Clinical illustration: thyroidnodule",
+      "kind": "image",
+      "value": "assets/clinical/thyroidnodule.webp"
     }
   ]
 }

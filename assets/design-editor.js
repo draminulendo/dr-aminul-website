@@ -4,6 +4,7 @@
  const r=await fetch('content/design.json',{cache:'no-store'});if(!r.ok)return;
  const {settings:s}=await r.json();if(!s)return;
  const root=document.documentElement;
+ const stat=document.querySelector('.stats .stat:nth-child(2) b');if(stat && /^\d[\d,]*\+?$/.test(s.patients_seen||''))stat.textContent=s.patients_seen;
  if(/^#[a-f\d]{6}$/i.test(s.accent_color||'')){root.style.setProperty('--acc',s.accent_color);root.style.setProperty('--accent',s.accent_color)}
  const num=(key,min,max)=>{let n=Number(s[key]);return Number.isFinite(n)?Math.min(max,Math.max(min,n)):null};
  const px=(key,min,max,css)=>{let n=num(key,min,max);if(n!==null)root.style.setProperty(css,n+'px')};

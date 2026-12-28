@@ -122,15 +122,15 @@
     },
     {
       "id": "edit-011",
-      "label": "PCOS & Reproductive Endocrinology",
+      "label": "PMOS (formerly PCOS) & Reproductive Endocrinology",
       "kind": "text",
-      "value": "PCOS & Reproductive Endocrinology"
+      "value": "PMOS (formerly PCOS) & Reproductive Endocrinology"
     },
     {
       "id": "edit-012",
-      "label": "পিসিওএস ও প্রজনন এন্ডোক্রাইনোলজি",
+      "label": "পিএমওএস (পূর্বনাম পিসিওএস) ও প্রজনন এন্ডোক্রাইনোলজি",
       "kind": "text",
-      "value": "পিসিওএস ও প্রজনন এন্ডোক্রাইনোলজি"
+      "value": "পিএমওএস (পূর্বনাম পিসিওএস) ও প্রজনন এন্ডোক্রাইনোলজি"
     },
     {
       "id": "edit-013",
@@ -178,13 +178,13 @@
       "id": "edit-020",
       "label": "PCOS (polycystic ovary syndrome) is a common hormonal condition in wom",
       "kind": "text",
-      "value": "PCOS (polycystic ovary syndrome) is a common hormonal condition in women where the ovaries may not regularly release eggs, often linked with higher androgen (male hormone) levels and insulin resistance."
+      "value": "Polyendocrine metabolic ovarian syndrome (PMOS), previously called polycystic ovary syndrome (PCOS), is a hormonal and metabolic condition. It may affect ovulation, androgen levels and insulin sensitivity. Ovarian cysts are not required for the diagnosis."
     },
     {
       "id": "edit-021",
       "label": "পিসিওএস (পলিসিস্টিক ওভারি সিনড্রোম) নারীদের একটি সাধারণ হরমোনজনিত সমস্",
       "kind": "text",
-      "value": "পিসিওএস (পলিসিস্টিক ওভারি সিনড্রোম) নারীদের একটি সাধারণ হরমোনজনিত সমস্যা, যেখানে ডিম্বাশয় নিয়মিত ডিম্বাণু ছাড়ে না, প্রায়ই উচ্চ অ্যান্ড্রোজেন (পুরুষ হরমোন) মাত্রা ও ইনসুলিন প্রতিরোধের সাথে সম্পর্কিত।"
+      "value": "পিএমওএস (পলিএন্ডোক্রাইন মেটাবলিক ওভারিয়ান সিনড্রোম), যা আগে পিসিওএস নামে পরিচিত ছিল, একটি হরমোন ও বিপাকজনিত সমস্যা। এতে ডিম্বস্ফোটন, অ্যান্ড্রোজেন হরমোন এবং ইনসুলিনের কার্যকারিতায় পরিবর্তন হতে পারে। রোগ নির্ণয়ের জন্য ডিম্বাশয়ে সিস্ট থাকা আবশ্যক নয়।"
     },
     {
       "id": "edit-022",
@@ -890,9 +890,9 @@
     },
     {
       "id": "edit-138",
-      "label": "2023 International Evidence-based Guideline for PCOS.",
+      "label": "International Evidence-based Guideline for PMOS (formerly PCOS), with 2026 terminology update.",
       "kind": "text",
-      "value": "2023 International Evidence-based Guideline for PCOS."
+      "value": "International Evidence-based Guideline for PMOS (formerly PCOS), with 2026 terminology update."
     },
     {
       "id": "edit-138",
@@ -1019,6 +1019,150 @@
       "label": "চেম্বার",
       "kind": "text",
       "value": "চেম্বার"
+    },
+    {
+      "id": "edit-155",
+      "label": "Prepare for your visit",
+      "kind": "text",
+      "value": "Prepare for your visit"
+    },
+    {
+      "id": "edit-156",
+      "label": "চিকিৎসকের পরামর্শের প্রস্তুতি",
+      "kind": "text",
+      "value": "চিকিৎসকের পরামর্শের প্রস্তুতি"
+    },
+    {
+      "id": "edit-157",
+      "label": "Period history",
+      "kind": "text",
+      "value": "Period history"
+    },
+    {
+      "id": "edit-158",
+      "label": "মাসিকের ইতিহাস",
+      "kind": "text",
+      "value": "মাসিকের ইতিহাস"
+    },
+    {
+      "id": "edit-159",
+      "label": "Skin & hair symptoms",
+      "kind": "text",
+      "value": "Skin & hair symptoms"
+    },
+    {
+      "id": "edit-160",
+      "label": "ত্বক ও লোমের সমস্যা",
+      "kind": "text",
+      "value": "ত্বক ও লোমের সমস্যা"
+    },
+    {
+      "id": "edit-161",
+      "label": "Metabolic health",
+      "kind": "text",
+      "value": "Metabolic health"
+    },
+    {
+      "id": "edit-162",
+      "label": "মেটাবলিক স্বাস্থ্য",
+      "kind": "text",
+      "value": "মেটাবলিক স্বাস্থ্য"
+    },
+    {
+      "id": "edit-163",
+      "label": "Bring available information to your visit. Assessment is tailored to your c",
+      "kind": "text",
+      "value": "Bring available information to your visit. Assessment is tailored to your condition; not everyone needs the same tests."
+    },
+    {
+      "id": "edit-164",
+      "label": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; স",
+      "kind": "text",
+      "value": "থাকলে সংশ্লিষ্ট তথ্য সঙ্গে আনুন। আপনার অবস্থা অনুযায়ী মূল্যায়ন করা হবে; সবার একই পরীক্ষা প্রয়োজন হয় না।"
+    },
+    {
+      "id": "edit-165",
+      "label": "More patient information",
+      "kind": "text",
+      "value": "More patient information"
+    },
+    {
+      "id": "edit-166",
+      "label": "আরও রোগীবান্ধব তথ্য",
+      "kind": "text",
+      "value": "আরও রোগীবান্ধব তথ্য"
+    },
+    {
+      "id": "edit-167",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-168",
+      "label": "স্বাস্থ্য আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্য আর্টিকেল"
+    },
+    {
+      "id": "edit-169",
+      "label": "Download patient resources",
+      "kind": "text",
+      "value": "Download patient resources"
+    },
+    {
+      "id": "edit-170",
+      "label": "রোগীর রিসোর্স ডাউনলোড",
+      "kind": "text",
+      "value": "রোগীর রিসোর্স ডাউনলোড"
+    },
+    {
+      "id": "edit-171",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-172",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    },
+    {
+      "id": "edit-173",
+      "label": "Clinical illustration: ovary",
+      "kind": "image",
+      "value": "assets/clinical/ovary.webp"
+    },
+    {
+      "id": "edit-174",
+      "label": "Clinical illustration: hair",
+      "kind": "image",
+      "value": "assets/clinical/hair.webp"
+    },
+    {
+      "id": "edit-175",
+      "label": "Clinical illustration: blood",
+      "kind": "image",
+      "value": "assets/clinical/blood.webp"
+    },
+    {
+      "id": "edit-176",
+      "label": "Clinical illustration: report",
+      "kind": "image",
+      "value": "assets/clinical/report.webp"
+    },
+    {
+      "id": "edit-177",
+      "label": "Clinical illustration: calendar",
+      "kind": "image",
+      "value": "assets/clinical/calendar.webp"
+    },
+    {
+      "id": "edit-178",
+      "label": "Clinical illustration: heart",
+      "kind": "image",
+      "value": "assets/clinical/heart.webp"
     }
   ]
 }

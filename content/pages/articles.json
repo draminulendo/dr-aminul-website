@@ -1,0 +1,184 @@
+{
+  "items": [
+    {
+      "id": "edit-001",
+      "label": "Home",
+      "kind": "text",
+      "value": "Home"
+    },
+    {
+      "id": "edit-002",
+      "label": "হোম",
+      "kind": "text",
+      "value": "হোম"
+    },
+    {
+      "id": "edit-003",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-004",
+      "label": "স্বাস্থ্যবিষয়ক আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্যবিষয়ক আর্টিকেল"
+    },
+    {
+      "id": "edit-005",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-006",
+      "label": "স্বাস্থ্যবিষয়ক আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্যবিষয়ক আর্টিকেল"
+    },
+    {
+      "id": "edit-007",
+      "label": "Evidence-informed articles in English and Bangla for patients and families.",
+      "kind": "text",
+      "value": "Evidence-informed articles in English and Bangla for patients and families."
+    },
+    {
+      "id": "edit-008",
+      "label": "রোগী ও পরিবারের জন্য বাংলা ও ইংরেজিতে প্রমাণভিত্তিক স্বাস্থ্যতথ্য।",
+      "kind": "text",
+      "value": "রোগী ও পরিবারের জন্য বাংলা ও ইংরেজিতে প্রমাণভিত্তিক স্বাস্থ্যতথ্য।"
+    },
+    {
+      "id": "edit-009",
+      "label": "Search articles",
+      "kind": "text",
+      "value": "Search articles"
+    },
+    {
+      "id": "edit-010",
+      "label": "আর্টিকেল খুঁজুন",
+      "kind": "text",
+      "value": "আর্টিকেল খুঁজুন"
+    },
+    {
+      "id": "edit-011",
+      "label": "Diabetic foot care: a daily routine",
+      "kind": "text",
+      "value": "Diabetic foot care: a daily routine"
+    },
+    {
+      "id": "edit-012",
+      "label": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস",
+      "kind": "text",
+      "value": "ডায়াবেটিসে পায়ের যত্ন: প্রতিদিনের অভ্যাস"
+    },
+    {
+      "id": "edit-013",
+      "label": "Practical foot checks and habits to help protect your feet.",
+      "kind": "text",
+      "value": "Practical foot checks and habits to help protect your feet."
+    },
+    {
+      "id": "edit-014",
+      "label": "পায়ের সুরক্ষায় সহজ দৈনিক অভ্যাস।",
+      "kind": "text",
+      "value": "পায়ের সুরক্ষায় সহজ দৈনিক অভ্যাস।"
+    },
+    {
+      "id": "edit-015",
+      "label": "Read article →",
+      "kind": "text",
+      "value": "Read article →"
+    },
+    {
+      "id": "edit-016",
+      "label": "আরও পড়ুন →",
+      "kind": "text",
+      "value": "আরও পড়ুন →"
+    },
+    {
+      "id": "edit-017",
+      "label": "When to take thyroid medicine",
+      "kind": "text",
+      "value": "When to take thyroid medicine"
+    },
+    {
+      "id": "edit-018",
+      "label": "থাইরয়েডের ওষুধ কখন খাবেন?",
+      "kind": "text",
+      "value": "থাইরয়েডের ওষুধ কখন খাবেন?"
+    },
+    {
+      "id": "edit-019",
+      "label": "A practical guide to taking prescribed levothyroxine consistently.",
+      "kind": "text",
+      "value": "A practical guide to taking prescribed levothyroxine consistently."
+    },
+    {
+      "id": "edit-020",
+      "label": "লেভোথাইরক্সিন নিয়মিত ও সঠিকভাবে গ্রহণের সহজ নির্দেশনা।",
+      "kind": "text",
+      "value": "লেভোথাইরক্সিন নিয়মিত ও সঠিকভাবে গ্রহণের সহজ নির্দেশনা।"
+    },
+    {
+      "id": "edit-021",
+      "label": "Read article →",
+      "kind": "text",
+      "value": "Read article →"
+    },
+    {
+      "id": "edit-022",
+      "label": "আরও পড়ুন →",
+      "kind": "text",
+      "value": "আরও পড়ুন →"
+    },
+    {
+      "id": "edit-023",
+      "label": "Vitamin D: facts and common myths",
+      "kind": "text",
+      "value": "Vitamin D: facts and common myths"
+    },
+    {
+      "id": "edit-024",
+      "label": "ভিটামিন ডি: তথ্য ও ভুল ধারণা",
+      "kind": "text",
+      "value": "ভিটামিন ডি: তথ্য ও ভুল ধারণা"
+    },
+    {
+      "id": "edit-025",
+      "label": "Understand what vitamin D does and why more is not always better.",
+      "kind": "text",
+      "value": "Understand what vitamin D does and why more is not always better."
+    },
+    {
+      "id": "edit-026",
+      "label": "ভিটামিন ডির ভূমিকা এবং অতিরিক্ত সেবনের ঝুঁকি জানুন।",
+      "kind": "text",
+      "value": "ভিটামিন ডির ভূমিকা এবং অতিরিক্ত সেবনের ঝুঁকি জানুন।"
+    },
+    {
+      "id": "edit-027",
+      "label": "Read article →",
+      "kind": "text",
+      "value": "Read article →"
+    },
+    {
+      "id": "edit-028",
+      "label": "আরও পড়ুন →",
+      "kind": "text",
+      "value": "আরও পড়ুন →"
+    },
+    {
+      "id": "edit-029",
+      "label": "No matching articles",
+      "kind": "text",
+      "value": "No matching articles"
+    },
+    {
+      "id": "edit-030",
+      "label": "কোনো আর্টিকেল পাওয়া যায়নি",
+      "kind": "text",
+      "value": "কোনো আর্টিকেল পাওয়া যায়নি"
+    }
+  ]
+}

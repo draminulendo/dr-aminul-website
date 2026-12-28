@@ -171,6 +171,9 @@ content:
     label: Design controls
     type: object
     fields:
+    - name: patients_seen
+      label: Patients seen / মোট রোগী
+      type: string
     - name: accent_color
       label: 'Accent color (hex, e.g. #087f8c)'
       type: string
@@ -556,6 +559,168 @@ content:
   label: Medical Disclaimer page
   type: file
   path: content/pages/medical-disclaimer.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+- name: articles
+  label: Articles
+  type: file
+  path: content/pages/articles.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+- name: resources
+  label: Resources
+  type: file
+  path: content/pages/resources.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+- name: academic
+  label: Academic
+  type: file
+  path: content/pages/academic.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+- name: diabetic-foot-care
+  label: Diabetic Foot Care
+  type: file
+  path: content/pages/diabetic-foot-care.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+- name: thyroid-medicine
+  label: Thyroid Medicine
+  type: file
+  path: content/pages/thyroid-medicine.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+- name: vitamin-d-myths
+  label: Vitamin D Myths
+  type: file
+  path: content/pages/vitamin-d-myths.json
   format: json
   fields:
   - name: items

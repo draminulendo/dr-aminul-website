@@ -1,0 +1,352 @@
+{
+  "items": [
+    {
+      "id": "edit-001",
+      "label": "Home",
+      "kind": "text",
+      "value": "Home"
+    },
+    {
+      "id": "edit-002",
+      "label": "হোম",
+      "kind": "text",
+      "value": "হোম"
+    },
+    {
+      "id": "edit-003",
+      "label": "Academic & professional",
+      "kind": "text",
+      "value": "Academic & professional"
+    },
+    {
+      "id": "edit-004",
+      "label": "একাডেমিক ও পেশাগত কার্যক্রম",
+      "kind": "text",
+      "value": "একাডেমিক ও পেশাগত কার্যক্রম"
+    },
+    {
+      "id": "edit-005",
+      "label": "Academic & professional",
+      "kind": "text",
+      "value": "Academic & professional"
+    },
+    {
+      "id": "edit-006",
+      "label": "একাডেমিক ও পেশাগত কার্যক্রম",
+      "kind": "text",
+      "value": "একাডেমিক ও পেশাগত কার্যক্রম"
+    },
+    {
+      "id": "edit-007",
+      "label": "LinkedIn profile",
+      "kind": "text",
+      "value": "LinkedIn profile"
+    },
+    {
+      "id": "edit-008",
+      "label": "LinkedIn প্রোফাইল",
+      "kind": "text",
+      "value": "LinkedIn প্রোফাইল"
+    },
+    {
+      "id": "edit-009",
+      "label": "Patient education",
+      "kind": "text",
+      "value": "Patient education"
+    },
+    {
+      "id": "edit-010",
+      "label": "রোগী শিক্ষা",
+      "kind": "text",
+      "value": "রোগী শিক্ষা"
+    },
+    {
+      "id": "edit-011",
+      "label": "Endocrine Society guidelines",
+      "kind": "text",
+      "value": "Endocrine Society guidelines"
+    },
+    {
+      "id": "edit-012",
+      "label": "এন্ডোক্রাইন সোসাইটি গাইডলাইন",
+      "kind": "text",
+      "value": "এন্ডোক্রাইন সোসাইটি গাইডলাইন"
+    },
+    {
+      "id": "edit-013",
+      "label": "Research",
+      "kind": "text",
+      "value": "Research"
+    },
+    {
+      "id": "edit-014",
+      "label": "গবেষণা",
+      "kind": "text",
+      "value": "গবেষণা"
+    },
+    {
+      "id": "edit-015",
+      "label": "Publications",
+      "kind": "text",
+      "value": "Publications"
+    },
+    {
+      "id": "edit-016",
+      "label": "প্রকাশনা",
+      "kind": "text",
+      "value": "প্রকাশনা"
+    },
+    {
+      "id": "edit-017",
+      "label": "10 peer-reviewed publications: 8 original articles and 2 case reports.",
+      "kind": "text",
+      "value": "10 peer-reviewed publications: 8 original articles and 2 case reports."
+    },
+    {
+      "id": "edit-018",
+      "label": "১০টি পিয়ার-রিভিউড প্রকাশনা: ৮টি মূল গবেষণা ও ২টি কেস রিপোর্ট।",
+      "kind": "text",
+      "value": "১০টি পিয়ার-রিভিউড প্রকাশনা: ৮টি মূল গবেষণা ও ২টি কেস রিপোর্ট।"
+    },
+    {
+      "id": "edit-019",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-020",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-021",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-022",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-023",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-024",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-025",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-026",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-027",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-028",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-029",
+      "label": "View article",
+      "kind": "text",
+      "value": "View article"
+    },
+    {
+      "id": "edit-030",
+      "label": "প্রবন্ধ দেখুন",
+      "kind": "text",
+      "value": "প্রবন্ধ দেখুন"
+    },
+    {
+      "id": "edit-031",
+      "label": "Case report",
+      "kind": "text",
+      "value": "Case report"
+    },
+    {
+      "id": "edit-032",
+      "label": "কেস রিপোর্ট",
+      "kind": "text",
+      "value": "কেস রিপোর্ট"
+    },
+    {
+      "id": "edit-033",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-034",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-035",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-036",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-037",
+      "label": "Case report",
+      "kind": "text",
+      "value": "Case report"
+    },
+    {
+      "id": "edit-038",
+      "label": "কেস রিপোর্ট",
+      "kind": "text",
+      "value": "কেস রিপোর্ট"
+    },
+    {
+      "id": "edit-039",
+      "label": "Original article",
+      "kind": "text",
+      "value": "Original article"
+    },
+    {
+      "id": "edit-040",
+      "label": "মূল গবেষণা",
+      "kind": "text",
+      "value": "মূল গবেষণা"
+    },
+    {
+      "id": "edit-041",
+      "label": "View article",
+      "kind": "text",
+      "value": "View article"
+    },
+    {
+      "id": "edit-042",
+      "label": "প্রবন্ধ দেখুন",
+      "kind": "text",
+      "value": "প্রবন্ধ দেখুন"
+    },
+    {
+      "id": "edit-043",
+      "label": "Events",
+      "kind": "text",
+      "value": "Events"
+    },
+    {
+      "id": "edit-044",
+      "label": "অনুষ্ঠান",
+      "kind": "text",
+      "value": "অনুষ্ঠান"
+    },
+    {
+      "id": "edit-045",
+      "label": "Conference presentation",
+      "kind": "text",
+      "value": "Conference presentation"
+    },
+    {
+      "id": "edit-046",
+      "label": "কনফারেন্সে উপস্থাপনা",
+      "kind": "text",
+      "value": "কনফারেন্সে উপস্থাপনা"
+    },
+    {
+      "id": "edit-047",
+      "label": "Presenting “Diabetes Distress in Young People with Diabetes” at the 8th Int",
+      "kind": "text",
+      "value": "Presenting “Diabetes Distress in Young People with Diabetes” at the 8th International Endocrine Conference 2025 and the 13th Annual General Meeting of the Bangladesh Endocrine Society (BES)."
+    },
+    {
+      "id": "edit-048",
+      "label": "বাংলাদেশ এন্ডোক্রাইন সোসাইটির (BES) ৮ম আন্তর্জাতিক এন্ডোক্রাইন কনফারেন্স ২০",
+      "kind": "text",
+      "value": "বাংলাদেশ এন্ডোক্রাইন সোসাইটির (BES) ৮ম আন্তর্জাতিক এন্ডোক্রাইন কনফারেন্স ২০২৫ ও ১৩তম বার্ষিক সাধারণ সভায় “Diabetes Distress in Young People with Diabetes” বিষয়ে উপস্থাপনা।"
+    },
+    {
+      "id": "edit-049",
+      "label": "Title slide: “Diabetes Distress in Young People with Diabetes”",
+      "kind": "text",
+      "value": "Title slide: “Diabetes Distress in Young People with Diabetes”"
+    },
+    {
+      "id": "edit-050",
+      "label": "শিরোনাম স্লাইড: “Diabetes Distress in Young People with Diabetes”",
+      "kind": "text",
+      "value": "শিরোনাম স্লাইড: “Diabetes Distress in Young People with Diabetes”"
+    },
+    {
+      "id": "edit-051",
+      "label": "Presenting at the conference",
+      "kind": "text",
+      "value": "Presenting at the conference"
+    },
+    {
+      "id": "edit-052",
+      "label": "কনফারেন্সে উপস্থাপনা",
+      "kind": "text",
+      "value": "কনফারেন্সে উপস্থাপনা"
+    },
+    {
+      "id": "edit-053",
+      "label": "Presenting at the conference",
+      "kind": "text",
+      "value": "Presenting at the conference"
+    },
+    {
+      "id": "edit-054",
+      "label": "কনফারেন্সে উপস্থাপনা",
+      "kind": "text",
+      "value": "কনফারেন্সে উপস্থাপনা"
+    },
+    {
+      "id": "edit-055",
+      "label": "For referring doctors",
+      "kind": "text",
+      "value": "For referring doctors"
+    },
+    {
+      "id": "edit-056",
+      "label": "রেফারকারী চিকিৎসকদের জন্য",
+      "kind": "text",
+      "value": "রেফারকারী চিকিৎসকদের জন্য"
+    },
+    {
+      "id": "edit-057",
+      "label": "For referrals, contact the appropriate chamber to arrange a visit and bring",
+      "kind": "text",
+      "value": "For referrals, contact the appropriate chamber to arrange a visit and bring the referral letter and test reports. Do not send identifiable reports through ordinary email or messaging. Emergencies require hospital care."
+    },
+    {
+      "id": "edit-058",
+      "label": "রেফারেলের জন্য সংশ্লিষ্ট চেম্বারে যোগাযোগ করে সিরিয়াল নিন এবং রেফারেল লেটা",
+      "kind": "text",
+      "value": "রেফারেলের জন্য সংশ্লিষ্ট চেম্বারে যোগাযোগ করে সিরিয়াল নিন এবং রেফারেল লেটার ও রিপোর্ট সঙ্গে আনুন। সাধারণ ইমেইল বা মেসেজে ব্যক্তিগত রিপোর্ট পাঠাবেন না। জরুরি অবস্থায় হাসপাতালে যান।"
+    }
+  ]
+}
