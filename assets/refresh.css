@@ -1,0 +1,42 @@
+/* Chamber, articles, FAQ and specialty refresh */
+#book>.grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px!important}
+#book .ch{background:#fff!important;border:1px solid #dce7ef!important;border-top:4px solid #147d87!important;border-radius:20px!important;padding:22px!important;box-shadow:0 10px 28px #1834490d!important;display:flex;flex-direction:column;align-items:stretch;gap:12px;min-width:0}
+#book .ch:nth-child(2){border-top-color:#ec008c!important}#book .ch:nth-child(3){border-top-color:#16823c!important}#book .ch:nth-child(4){border-top-color:#436cc2!important}
+.chamber-head{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:76px;border-bottom:1px solid #e2e9ef;padding-bottom:12px}
+.chamber-logo{width:min(62%,220px)!important;height:64px!important;object-fit:contain;object-position:left center;margin:0!important}
+.chamber-logo[src$="/patiya.webp"]{height:108px!important;object-position:left center!important}
+.chamber-nameplate{color:#244a72;font-weight:750;font-size:15px;max-width:62%;line-height:1.3}
+#book .ch .tag{margin:0!important;white-space:normal;text-align:center;font-size:12px!important}
+#book .ch h3{font-size:20px!important;color:#163b4d;margin:0!important;line-height:1.3}
+#book .ch p{margin:0!important;line-height:1.55;color:#475d69}
+#book .ch .ch-address{flex:1}
+#book .ch .ch-hours{padding:10px 12px;background:#eef7f7;border-radius:10px;color:#095e62;font-weight:700}
+#book .ch .calls{display:flex!important;flex-wrap:wrap;gap:8px!important;margin:0!important}
+#book .ch .call{padding:10px 12px!important;border:1px solid #cbdde5!important;border-radius:9px!important;background:#f6fafc!important;color:#16435c!important;font-size:13px!important;text-decoration:none;line-height:1.3;overflow-wrap:anywhere}
+#book .ch .call[href^="tel:"]{background:#0d6f77!important;border-color:#0d6f77!important;color:white!important}
+#book .ch .call[href*="wa.me"]{background:#e6f7ed!important;color:#13623a!important;border-color:#c0e6d1!important}
+#book .online{padding:22px!important;border-radius:20px!important}
+#book .online .btn:has(.tele-logo){background:#fff!important;color:#143847!important;border:1px solid #c8dbe0!important;display:inline-flex!important;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 22px!important;min-width:170px}
+.tele-logo{width:135px!important;height:45px!important;object-fit:contain}
+#faq{margin-top:35px!important;padding:28px!important;background:linear-gradient(145deg,#f1f9fa,#f9fafc)!important;border:1px solid #deebef;border-radius:22px}
+.faq-search-row{display:flex;gap:8px;margin:10px 0}
+#faq-search{min-width:0;flex:1;padding:14px;border:1px solid #90b9bf;border-radius:10px;background:white;color:#163949;font:inherit}
+#faq-clear{font:inherit;color:#115d64;background:white;border:1px solid #90b9bf;border-radius:10px;padding:10px 16px;cursor:pointer}
+#faq-count{font-size:13px;color:#45626e;margin:8px 0 14px}
+#faq .faq-list{display:grid;gap:10px}
+#faq .faq-item{background:#fff!important;border:1px solid #dce8ee!important;border-radius:12px!important;overflow:hidden}
+#faq .faq-item[open]{border-color:#9ac8cb!important;box-shadow:0 5px 16px #1d646711}
+#faq .faq-item summary{cursor:pointer;padding:16px!important;gap:12px;display:flex!important;justify-content:space-between;align-items:center;color:#153e52;font-size:16px!important}
+#faq .faq-item[open] .faq-chevron{transform:rotate(180deg)}
+#faq .faq-item .faq-answer{padding:0 17px 16px!important;color:#344c5b;line-height:1.7}
+#faq .faq-item[hidden],.hub-card[hidden],#faq-empty[hidden]{display:none!important}
+#care .expertise-card h3{background:var(--specialty,#246e83)!important;color:white!important;padding:10px 14px!important;text-align:left!important}
+#cond-diabetes{--specialty:#126d78}#cond-thyroid{--specialty:#6b4ba0}#cond-pcos{--specialty:#9d3a71}#cond-obesity{--specialty:#2c7551}#cond-mens{--specialty:#255c9c}#cond-bone{--specialty:#97611c}#cond-adrenal{--specialty:#a4433a}#cond-growth{--specialty:#397a42}#cond-menopause{--specialty:#8a497e}
+.article-cover{width:100%!important;height:142px!important;object-fit:cover!important;border-radius:10px!important;margin:0 0 12px!important;background:#edf6f8}
+.article-lead .clinical-cover{width:min(100%,300px)!important;height:auto!important;max-height:200px;object-fit:contain;border-radius:12px}
+.article-block{line-height:1.8!important}
+.article-block img{width:100%;max-width:340px;height:auto;border-radius:12px;display:block;margin:14px 0}
+.chart-download{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px;align-items:center;padding:20px;border:1px solid #d0e3e7;border-radius:16px;background:#f2faf9;margin:24px 0}
+.chart-download img{width:100%;max-height:300px;object-fit:contain;border-radius:9px}
+.chart-download a{display:inline-block;margin:8px 8px 0 0;background:#116c74;color:white;border-radius:9px;padding:10px 15px;text-decoration:none}
+@media(max-width:650px){#book>.grid,.chart-download{grid-template-columns:1fr!important}#book .ch{padding:16px!important}#faq{padding:16px!important}.article-cover{height:125px!important}}

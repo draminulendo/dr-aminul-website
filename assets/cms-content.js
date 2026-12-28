@@ -33,14 +33,16 @@
     if(!grid)return;
     grid.replaceChildren();
     for(const item of entries){
-      const c=document.createElement('div');c.className='card ch';
+      const c=document.createElement('article');c.className='card ch';
       const tag=document.createElement('span');tag.className='tag';
       tag.innerHTML='<span class="en"></span><span class="bn"></span>';enbn(tag,item.area);
       const h=document.createElement('h3');setText(h,item.name);
-      const p=document.createElement('p');p.textContent='📍 '+(item.address||'');
-      const hours=document.createElement('p');hours.innerHTML='🕒 <span class="en"></span><span class="bn"></span>';enbn(hours,item.hours);
+      const p=document.createElement('p');p.className='ch-address';p.textContent='📍 '+(item.address||'');
+      const hours=document.createElement('p');hours.className='ch-hours';hours.innerHTML='🕒 <span class="en"></span><span class="bn"></span>';enbn(hours,item.hours);
       const links=document.createElement('div');links.className='calls';setLinks(links,item.links);
-      c.append(tag,h,p,hours,links);grid.appendChild(c);
+      const head=document.createElement('div');head.className='chamber-head';
+      if(/^assets\/brands\/[a-z0-9_.-]+\.(svg|png|webp|jpe?g)$/i.test(item.logo||'')){const img=document.createElement('img');img.className='chamber-logo';img.src=item.logo;img.alt=item.name+' logo';img.width=220;img.height=64;head.append(img)}else{const label=document.createElement('div');label.className='chamber-nameplate';label.textContent=item.name;head.append(label)}
+      head.append(tag);c.append(head,h,p,hours,links);grid.appendChild(c);
     }
   }
   async function updateExpertise(){
@@ -83,11 +85,12 @@
       const number=document.createElement('span');number.className='faq-index';number.textContent=String(i+1).padStart(2,'0');
       const question=document.createElement('span');question.className='faq-question';question.innerHTML='<span class="en"></span><span class="bn"></span>';enbn(question,item.question);
       const chevron=document.createElement('span');chevron.className='faq-chevron';chevron.setAttribute('aria-hidden','true');chevron.textContent='⌄';
-      summary.append(number,question,chevron);
+      summary.append(question,chevron);
       const answer=document.createElement('div');answer.className='faq-answer';
       const p=document.createElement('p');p.innerHTML='<span class="en"></span><span class="bn"></span>';enbn(p,item.answer);
       answer.appendChild(p);details.append(summary,answer);list.appendChild(details);
     });
+    document.dispatchEvent(new Event('faq-updated'));
   }
   Promise.allSettled([updateChambers(),updateExpertise(),updateTrust(),updateFaq()])
     .then(results=>results.forEach((result,i)=>{if(result.status==='rejected')console.warn('CMS content unavailable:',i,result.reason)}));

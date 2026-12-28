@@ -14,6 +14,9 @@ content:
     list:
       collapsible: true
     fields:
+    - name: logo
+      label: Official logo image path
+      type: string
     - name: area
       label: Location
       type: object
@@ -721,6 +724,118 @@ content:
   label: Vitamin D Myths
   type: file
   path: content/pages/vitamin-d-myths.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+
+- name: blood-sugar-targets
+  label: Blood Sugar Targets
+  type: file
+  path: content/pages/blood-sugar-targets.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+
+- name: low-blood-sugar
+  label: Low Blood Sugar
+  type: file
+  path: content/pages/low-blood-sugar.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+
+- name: underactive-thyroid
+  label: Underactive Thyroid
+  type: file
+  path: content/pages/underactive-thyroid.json
+  format: json
+  fields:
+  - name: items
+    label: Editable text, image and links
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: id
+      label: Element ID (do not change)
+      type: string
+      readonly: true
+    - name: label
+      label: What this controls
+      type: string
+      readonly: true
+    - name: kind
+      label: Type (do not change)
+      type: string
+      readonly: true
+    - name: value
+      label: Text, image path or link
+      type: text
+
+- name: diabetes-care-schedule
+  label: Diabetes Care Schedule
+  type: file
+  path: content/pages/diabetes-care-schedule.json
   format: json
   fields:
   - name: items

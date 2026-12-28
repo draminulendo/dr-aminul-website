@@ -32,7 +32,8 @@
           "label": "🌐 Omnicare page",
           "url": "https://omnicarebd.com/doctors/dr-mohammad-aminul-islam"
         }
-      ]
+      ],
+      "logo": "assets/brands/omnicare.svg"
     },
     {
       "area": {
@@ -53,8 +54,17 @@
         {
           "label": "🗺️ Google Maps directions গুগল ম্যাপে দিকনির্দেশ",
           "url": "https://www.google.com/maps/dir/?api=1&destination=840%20Kazipara%2C%20Begum%20Rokeya%20Shoroni%2C%20Mirpur%2C%20Dhaka%20-%201216%2C%20Bangladesh"
+        },
+        {
+          "label": "💬 WhatsApp (appointment)",
+          "url": "https://wa.me/8801871550536"
+        },
+        {
+          "label": "🌐 BRAC Healthcare profile",
+          "url": "https://brachealthcare.com/doctor/dr-md-aminul-islam/"
         }
-      ]
+      ],
+      "logo": "assets/brands/brac.svg"
     },
     {
       "area": {
@@ -88,7 +98,8 @@
           "label": "🌐 Epic page",
           "url": "https://www.epichcl.com/doctors/dr-mohammad-aminul-islam"
         }
-      ]
+      ],
+      "logo": "assets/brands/epic.png"
     },
     {
       "area": {
@@ -118,7 +129,8 @@
           "label": "🗺️ Directions দিকনির্দেশ",
           "url": "https://maps.app.goo.gl/xMk2jbu3uLonwim27"
         }
-      ]
+      ],
+      "logo": "assets/brands/patiya.webp"
     }
   ]
 }

@@ -1,0 +1,220 @@
+{
+  "items": [
+    {
+      "id": "edit-001",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-002",
+      "label": "স্বাস্থ্য আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্য আর্টিকেল"
+    },
+    {
+      "id": "edit-003",
+      "label": "Blood sugar targets and HbA1c",
+      "kind": "text",
+      "value": "Blood sugar targets and HbA1c"
+    },
+    {
+      "id": "edit-004",
+      "label": "রক্তে সুগারের লক্ষ্যমাত্রা ও HbA1c",
+      "kind": "text",
+      "value": "রক্তে সুগারের লক্ষ্যমাত্রা ও HbA1c"
+    },
+    {
+      "id": "edit-005",
+      "label": "Understand what your meter and HbA1c mean.",
+      "kind": "text",
+      "value": "Understand what your meter and HbA1c mean."
+    },
+    {
+      "id": "edit-006",
+      "label": "গ্লুকোমিটার ও HbA1c রিপোর্ট বুঝুন।",
+      "kind": "text",
+      "value": "গ্লুকোমিটার ও HbA1c রিপোর্ট বুঝুন।"
+    },
+    {
+      "id": "edit-007",
+      "label": "What are the usual targets?",
+      "kind": "text",
+      "value": "What are the usual targets?"
+    },
+    {
+      "id": "edit-008",
+      "label": "সাধারণ লক্ষ্যমাত্রা কত?",
+      "kind": "text",
+      "value": "সাধারণ লক্ষ্যমাত্রা কত?"
+    },
+    {
+      "id": "edit-009",
+      "label": "For many nonpregnant adults with diabetes, glucose before meals is 80–130 mg/dL (4.4–7.2 mmol/L); 1–",
+      "kind": "text",
+      "value": "For many nonpregnant adults with diabetes, glucose before meals is 80–130 mg/dL (4.4–7.2 mmol/L); 1–2 hours after the start of a meal, below 180 mg/dL (10 mmol/L). HbA1c below 7% is a common goal. Pregnancy, frailty, hypoglycemia risk and other illnesses may require different targets."
+    },
+    {
+      "id": "edit-010",
+      "label": "গর্ভবতী নন এমন অনেক প্রাপ্তবয়স্ক ডায়াবেটিস রোগীর খাবারের আগে ৮০–১৩০ mg/dL (৪.৪–৭.২ mmol/L), খাবার ",
+      "kind": "text",
+      "value": "গর্ভবতী নন এমন অনেক প্রাপ্তবয়স্ক ডায়াবেটিস রোগীর খাবারের আগে ৮০–১৩০ mg/dL (৪.৪–৭.২ mmol/L), খাবার শুরু করার ১–২ ঘণ্টা পরে ১৮০ mg/dL (১০ mmol/L)-এর নিচে এবং HbA1c ৭%-এর নিচে রাখা সাধারণ লক্ষ্য। গর্ভাবস্থা, দুর্বলতা, সুগার কমে যাওয়ার ঝুঁকি ও অন্য রোগে লক্ষ্য আলাদা হতে পারে।"
+    },
+    {
+      "id": "edit-011",
+      "label": "How to record glucose",
+      "kind": "text",
+      "value": "How to record glucose"
+    },
+    {
+      "id": "edit-012",
+      "label": "সুগারের রেকর্ড রাখুন",
+      "kind": "text",
+      "value": "সুগারের রেকর্ড রাখুন"
+    },
+    {
+      "id": "edit-013",
+      "label": "Wash and dry your hands before using your meter. Write down the time, glucose result, meals, activit",
+      "kind": "text",
+      "value": "Wash and dry your hands before using your meter. Write down the time, glucose result, meals, activity and any symptoms. Bring the log to your next appointment. Ask your clinician which times and frequency are best for you."
+    },
+    {
+      "id": "edit-014",
+      "label": "গ্লুকোমিটার ব্যবহারের আগে হাত ধুয়ে শুকিয়ে নিন। সময়, সুগার, খাবার, শারীরিক পরিশ্রম ও উপসর্গ লিখুন।",
+      "kind": "text",
+      "value": "গ্লুকোমিটার ব্যবহারের আগে হাত ধুয়ে শুকিয়ে নিন। সময়, সুগার, খাবার, শারীরিক পরিশ্রম ও উপসর্গ লিখুন। পরবর্তী সাক্ষাতে রেকর্ড আনুন। কখন ও কতবার মাপবেন, চিকিৎসকের সঙ্গে ঠিক করুন।"
+    },
+    {
+      "id": "edit-015",
+      "label": "HbA1c is not the same as a daily reading",
+      "kind": "text",
+      "value": "HbA1c is not the same as a daily reading"
+    },
+    {
+      "id": "edit-016",
+      "label": "HbA1c আর দৈনিক সুগার এক নয়",
+      "kind": "text",
+      "value": "HbA1c আর দৈনিক সুগার এক নয়"
+    },
+    {
+      "id": "edit-017",
+      "label": "HbA1c reflects glucose exposure over the past two to three months. It does not show every low or hig",
+      "kind": "text",
+      "value": "HbA1c reflects glucose exposure over the past two to three months. It does not show every low or high episode. Some forms of anemia, hemoglobin variants and other conditions can make it less reliable."
+    },
+    {
+      "id": "edit-018",
+      "label": "HbA1c গত ২–৩ মাসের সুগারের ধারণা দেয়; প্রতিটি কম বা বেশি সুগার দেখায় না। কিছু রক্তস্বল্পতা, হিমোগ্",
+      "kind": "text",
+      "value": "HbA1c গত ২–৩ মাসের সুগারের ধারণা দেয়; প্রতিটি কম বা বেশি সুগার দেখায় না। কিছু রক্তস্বল্পতা, হিমোগ্লোবিনের বৈচিত্র্য ও অন্যান্য অবস্থায় ফল কম নির্ভরযোগ্য হতে পারে।"
+    },
+    {
+      "id": "edit-019",
+      "label": "When to contact your doctor",
+      "kind": "text",
+      "value": "When to contact your doctor"
+    },
+    {
+      "id": "edit-020",
+      "label": "কখন চিকিৎসকের সঙ্গে যোগাযোগ করবেন",
+      "kind": "text",
+      "value": "কখন চিকিৎসকের সঙ্গে যোগাযোগ করবেন"
+    },
+    {
+      "id": "edit-021",
+      "label": "Repeated low or high readings, new illness or medication changes may require clinical review. Vomiti",
+      "kind": "text",
+      "value": "Repeated low or high readings, new illness or medication changes may require clinical review. Vomiting, abdominal pain, deep breathing or confusion with high glucose require urgent assessment. Do not change insulin or other medicines based on one isolated result without a plan."
+    },
+    {
+      "id": "edit-022",
+      "label": "বারবার সুগার কমা-বাড়া, নতুন অসুস্থতা বা ওষুধ পরিবর্তনে চিকিৎসকের পরামর্শ লাগতে পারে। বেশি সুগারের স",
+      "kind": "text",
+      "value": "বারবার সুগার কমা-বাড়া, নতুন অসুস্থতা বা ওষুধ পরিবর্তনে চিকিৎসকের পরামর্শ লাগতে পারে। বেশি সুগারের সঙ্গে বমি, পেটে ব্যথা, গভীর শ্বাস বা বিভ্রান্তি হলে জরুরি চিকিৎসা নিন। নির্ধারিত পরিকল্পনা ছাড়া একবারের ফল দেখে ইনসুলিন বা ওষুধ পরিবর্তন করবেন না।"
+    },
+    {
+      "id": "edit-023",
+      "label": "Diabetes glucose chart",
+      "kind": "text",
+      "value": "Diabetes glucose chart"
+    },
+    {
+      "id": "edit-024",
+      "label": "ডায়াবেটিস সুগার চার্ট",
+      "kind": "text",
+      "value": "ডায়াবেটিস সুগার চার্ট"
+    },
+    {
+      "id": "edit-025",
+      "label": "Typical glucose and HbA1c targets, low-glucose advice and a printable 7-day record. Individual goals",
+      "kind": "text",
+      "value": "Typical glucose and HbA1c targets, low-glucose advice and a printable 7-day record. Individual goals may differ."
+    },
+    {
+      "id": "edit-026",
+      "label": "সাধারণ সুগার ও HbA1c লক্ষ্যমাত্রা, সুগার কমলে করণীয় এবং ৭ দিনের রেকর্ড। ব্যক্তিভেদে লক্ষ্য আলাদা হত",
+      "kind": "text",
+      "value": "সাধারণ সুগার ও HbA1c লক্ষ্যমাত্রা, সুগার কমলে করণীয় এবং ৭ দিনের রেকর্ড। ব্যক্তিভেদে লক্ষ্য আলাদা হতে পারে।"
+    },
+    {
+      "id": "edit-027",
+      "label": "Reference",
+      "kind": "text",
+      "value": "Reference"
+    },
+    {
+      "id": "edit-028",
+      "label": "রেফারেন্স",
+      "kind": "text",
+      "value": "রেফারেন্স"
+    },
+    {
+      "id": "edit-029",
+      "label": "General education; individual care requires a clinician.",
+      "kind": "text",
+      "value": "General education; individual care requires a clinician."
+    },
+    {
+      "id": "edit-030",
+      "label": "সাধারণ স্বাস্থ্যতথ্য; ব্যক্তিগত চিকিৎসার জন্য চিকিৎসকের পরামর্শ নিন।",
+      "kind": "text",
+      "value": "সাধারণ স্বাস্থ্যতথ্য; ব্যক্তিগত চিকিৎসার জন্য চিকিৎসকের পরামর্শ নিন।"
+    },
+    {
+      "id": "edit-031",
+      "label": "All articles",
+      "kind": "text",
+      "value": "All articles"
+    },
+    {
+      "id": "edit-032",
+      "label": "সব আর্টিকেল",
+      "kind": "text",
+      "value": "সব আর্টিকেল"
+    },
+    {
+      "id": "edit-033",
+      "label": "Related condition",
+      "kind": "text",
+      "value": "Related condition"
+    },
+    {
+      "id": "edit-034",
+      "label": "সংশ্লিষ্ট রোগ",
+      "kind": "text",
+      "value": "সংশ্লিষ্ট রোগ"
+    },
+    {
+      "id": "edit-035",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-036",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    }
+  ]
+}

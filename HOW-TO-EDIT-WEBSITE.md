@@ -40,3 +40,11 @@ The website remains static; no passwords, patient records, or health data are st
 - The PMOS (formerly PCOS) page uses the updated 2026 nomenclature; its original pcos.html URL is preserved.
 - 12,000+ is the configured patient count. The existing chamber hours, phone numbers and maps are retained; confirm all schedules before deployment.
 - No LinkedIn posts have been imported.
+
+## December 28 refresh
+- Chamber details and official logo paths: edit `content/chambers.json`. Logo assets live under `assets/brands/`.
+- The FAQ search reads the bilingual items from `content/faq.json`. For SEO, keep the static fallback and FAQPage structured data in index.html aligned when editing questions.
+- Additional patient articles: blood-sugar-targets.html, low-blood-sugar.html, underactive-thyroid.html, diabetes-care-schedule.html. Their editable text is registered in Pages CMS.
+- Bilingual glucose chart: `resources/diabetes-chart.pdf` for A4 print and `resources/diabetes-chart.png` for HD sharing.
+- The obsolete educational photo gallery page and styling have been removed at the site owner’s request. Patient articles and resources remain available.
+- Chamber schedules are unchanged from the 28 Dec main snapshot. Verify the BRAC schedule directly with the chamber (its public profile currently shows a different time).

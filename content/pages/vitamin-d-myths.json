@@ -179,6 +179,30 @@
       "label": "অ্যাপয়েন্টমেন্ট",
       "kind": "text",
       "value": "অ্যাপয়েন্টমেন্ট"
+    },
+    {
+      "id": "edit-031",
+      "label": "Who may need special advice?",
+      "kind": "text",
+      "value": "Who may need special advice?"
+    },
+    {
+      "id": "edit-032",
+      "label": "কাদের বিশেষ পরামর্শ প্রয়োজন?",
+      "kind": "text",
+      "value": "কাদের বিশেষ পরামর্শ প্রয়োজন?"
+    },
+    {
+      "id": "edit-033",
+      "label": "People with osteoporosis, malabsorption, kidney disease or other relevant conditions may need indivi",
+      "kind": "text",
+      "value": "People with osteoporosis, malabsorption, kidney disease or other relevant conditions may need individualized testing and supplementation. Avoid combining multiple high-dose vitamin D products without advice."
+    },
+    {
+      "id": "edit-034",
+      "label": "অস্টিওপোরোসিস, শোষণজনিত সমস্যা, কিডনি রোগ বা অন্যান্য প্রাসঙ্গিক রোগে ব্যক্তিভিত্তিক পরীক্ষা ও সাপ্ল",
+      "kind": "text",
+      "value": "অস্টিওপোরোসিস, শোষণজনিত সমস্যা, কিডনি রোগ বা অন্যান্য প্রাসঙ্গিক রোগে ব্যক্তিভিত্তিক পরীক্ষা ও সাপ্লিমেন্ট লাগতে পারে। পরামর্শ ছাড়া একাধিক উচ্চমাত্রার ভিটামিন ডি একসঙ্গে খাবেন না।"
     }
   ]
 }

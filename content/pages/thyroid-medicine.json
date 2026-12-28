@@ -179,6 +179,30 @@
       "label": "অ্যাপয়েন্টমেন্ট",
       "kind": "text",
       "value": "অ্যাপয়েন্টমেন্ট"
+    },
+    {
+      "id": "edit-031",
+      "label": "Medicines and supplements",
+      "kind": "text",
+      "value": "Medicines and supplements"
+    },
+    {
+      "id": "edit-032",
+      "label": "ওষুধ ও সাপ্লিমেন্ট",
+      "kind": "text",
+      "value": "ওষুধ ও সাপ্লিমেন্ট"
+    },
+    {
+      "id": "edit-033",
+      "label": "Tell your clinician about all medicines and supplements, including calcium, iron and biotin. Calcium",
+      "kind": "text",
+      "value": "Tell your clinician about all medicines and supplements, including calcium, iron and biotin. Calcium and iron may reduce levothyroxine absorption; biotin can interfere with some thyroid laboratory tests. Ask for specific timing instructions."
+    },
+    {
+      "id": "edit-034",
+      "label": "ক্যালসিয়াম, আয়রন, বায়োটিনসহ সব ওষুধ ও সাপ্লিমেন্টের কথা চিকিৎসককে জানান। ক্যালসিয়াম ও আয়রন লেভো",
+      "kind": "text",
+      "value": "ক্যালসিয়াম, আয়রন, বায়োটিনসহ সব ওষুধ ও সাপ্লিমেন্টের কথা চিকিৎসককে জানান। ক্যালসিয়াম ও আয়রন লেভোথাইরক্সিনের শোষণ কমাতে পারে; বায়োটিন কিছু পরীক্ষার ফলে প্রভাব ফেলে। সঠিক সময় সম্পর্কে জেনে নিন।"
     }
   ]
 }

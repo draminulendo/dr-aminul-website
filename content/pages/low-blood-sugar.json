@@ -1,0 +1,196 @@
+{
+  "items": [
+    {
+      "id": "edit-001",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-002",
+      "label": "স্বাস্থ্য আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্য আর্টিকেল"
+    },
+    {
+      "id": "edit-003",
+      "label": "Low blood sugar: what to do",
+      "kind": "text",
+      "value": "Low blood sugar: what to do"
+    },
+    {
+      "id": "edit-004",
+      "label": "রক্তে সুগার কমে গেলে কী করবেন",
+      "kind": "text",
+      "value": "রক্তে সুগার কমে গেলে কী করবেন"
+    },
+    {
+      "id": "edit-005",
+      "label": "Recognize and respond to hypoglycemia safely.",
+      "kind": "text",
+      "value": "Recognize and respond to hypoglycemia safely."
+    },
+    {
+      "id": "edit-006",
+      "label": "হাইপোগ্লাইসেমিয়া চিনুন ও নিরাপদ পদক্ষেপ নিন।",
+      "kind": "text",
+      "value": "হাইপোগ্লাইসেমিয়া চিনুন ও নিরাপদ পদক্ষেপ নিন।"
+    },
+    {
+      "id": "edit-007",
+      "label": "Recognize the warning signs",
+      "kind": "text",
+      "value": "Recognize the warning signs"
+    },
+    {
+      "id": "edit-008",
+      "label": "সতর্কতার লক্ষণ চিনুন",
+      "kind": "text",
+      "value": "সতর্কতার লক্ষণ চিনুন"
+    },
+    {
+      "id": "edit-009",
+      "label": "Shaking, sweating, hunger, dizziness, fast heartbeat or confusion can signal low glucose. A glucose ",
+      "kind": "text",
+      "value": "Shaking, sweating, hunger, dizziness, fast heartbeat or confusion can signal low glucose. A glucose value below 70 mg/dL (3.9 mmol/L) is low. Some people have no warning symptoms."
+    },
+    {
+      "id": "edit-010",
+      "label": "কাঁপুনি, ঘাম, ক্ষুধা, মাথা ঘোরা, বুক ধড়ফড় বা বিভ্রান্তি সুগার কমার লক্ষণ হতে পারে। ৭০ mg/dL (৩.৯ m",
+      "kind": "text",
+      "value": "কাঁপুনি, ঘাম, ক্ষুধা, মাথা ঘোরা, বুক ধড়ফড় বা বিভ্রান্তি সুগার কমার লক্ষণ হতে পারে। ৭০ mg/dL (৩.৯ mmol/L)-এর নিচে সুগার কম বলে গণ্য। কারও কোনো লক্ষণ নাও থাকতে পারে।"
+    },
+    {
+      "id": "edit-011",
+      "label": "If conscious and able to swallow",
+      "kind": "text",
+      "value": "If conscious and able to swallow"
+    },
+    {
+      "id": "edit-012",
+      "label": "সচেতন এবং গিলতে পারলে",
+      "kind": "text",
+      "value": "সচেতন এবং গিলতে পারলে"
+    },
+    {
+      "id": "edit-013",
+      "label": "For most adults, take 15 g of fast-acting carbohydrate, wait 15 minutes and recheck. If still below ",
+      "kind": "text",
+      "value": "For most adults, take 15 g of fast-acting carbohydrate, wait 15 minutes and recheck. If still below 70 mg/dL, repeat. When recovered, have a meal or suitable snack if the next meal is not soon. Young children need an individualized amount."
+    },
+    {
+      "id": "edit-014",
+      "label": "অধিকাংশ প্রাপ্তবয়স্কের ক্ষেত্রে ১৫ গ্রাম দ্রুত শোষিত শর্করা গ্রহণ করে ১৫ মিনিট পর আবার মাপুন। ৭০ mg",
+      "kind": "text",
+      "value": "অধিকাংশ প্রাপ্তবয়স্কের ক্ষেত্রে ১৫ গ্রাম দ্রুত শোষিত শর্করা গ্রহণ করে ১৫ মিনিট পর আবার মাপুন। ৭০ mg/dL-এর নিচে থাকলে পুনরাবৃত্তি করুন। সুগার স্বাভাবিক হলে পরের খাবার দেরি হলে উপযুক্ত নাশতা বা খাবার খান। ছোট শিশুর পরিমাণ আলাদা করে ঠিক করতে হয়।"
+    },
+    {
+      "id": "edit-015",
+      "label": "Severe hypoglycemia is an emergency",
+      "kind": "text",
+      "value": "Severe hypoglycemia is an emergency"
+    },
+    {
+      "id": "edit-016",
+      "label": "তীব্র হাইপোগ্লাইসেমিয়া জরুরি অবস্থা",
+      "kind": "text",
+      "value": "তীব্র হাইপোগ্লাইসেমিয়া জরুরি অবস্থা"
+    },
+    {
+      "id": "edit-017",
+      "label": "If someone cannot swallow, is unconscious or has a seizure, do not give anything by mouth. Seek emer",
+      "kind": "text",
+      "value": "If someone cannot swallow, is unconscious or has a seizure, do not give anything by mouth. Seek emergency medical help. Use prescribed glucagon if available and someone is trained to give it."
+    },
+    {
+      "id": "edit-018",
+      "label": "গিলতে না পারলে, অজ্ঞান হলে বা খিঁচুনি হলে মুখে কিছু দেবেন না। জরুরি চিকিৎসা নিন। নির্ধারিত গ্লুকাগন ",
+      "kind": "text",
+      "value": "গিলতে না পারলে, অজ্ঞান হলে বা খিঁচুনি হলে মুখে কিছু দেবেন না। জরুরি চিকিৎসা নিন। নির্ধারিত গ্লুকাগন থাকলে প্রশিক্ষণপ্রাপ্ত ব্যক্তি ব্যবহার করতে পারেন।"
+    },
+    {
+      "id": "edit-019",
+      "label": "Prevent another episode",
+      "kind": "text",
+      "value": "Prevent another episode"
+    },
+    {
+      "id": "edit-020",
+      "label": "পরবর্তীবার প্রতিরোধ করুন",
+      "kind": "text",
+      "value": "পরবর্তীবার প্রতিরোধ করুন"
+    },
+    {
+      "id": "edit-021",
+      "label": "Review meal timing, activity, medication and glucose records with your doctor. Carry fast-acting glu",
+      "kind": "text",
+      "value": "Review meal timing, activity, medication and glucose records with your doctor. Carry fast-acting glucose and teach family members what to do. Recurrent episodes need a treatment review."
+    },
+    {
+      "id": "edit-022",
+      "label": "খাবারের সময়, ব্যায়াম, ওষুধ ও সুগারের রেকর্ড চিকিৎসকের সঙ্গে পর্যালোচনা করুন। দ্রুত শোষিত গ্লুকোজ স",
+      "kind": "text",
+      "value": "খাবারের সময়, ব্যায়াম, ওষুধ ও সুগারের রেকর্ড চিকিৎসকের সঙ্গে পর্যালোচনা করুন। দ্রুত শোষিত গ্লুকোজ সঙ্গে রাখুন এবং পরিবারের সদস্যদের করণীয় শেখান। বারবার হলে চিকিৎসা পরিকল্পনা পুনর্মূল্যায়ন জরুরি।"
+    },
+    {
+      "id": "edit-023",
+      "label": "Reference",
+      "kind": "text",
+      "value": "Reference"
+    },
+    {
+      "id": "edit-024",
+      "label": "রেফারেন্স",
+      "kind": "text",
+      "value": "রেফারেন্স"
+    },
+    {
+      "id": "edit-025",
+      "label": "General education; individual care requires a clinician.",
+      "kind": "text",
+      "value": "General education; individual care requires a clinician."
+    },
+    {
+      "id": "edit-026",
+      "label": "সাধারণ স্বাস্থ্যতথ্য; ব্যক্তিগত চিকিৎসার জন্য চিকিৎসকের পরামর্শ নিন।",
+      "kind": "text",
+      "value": "সাধারণ স্বাস্থ্যতথ্য; ব্যক্তিগত চিকিৎসার জন্য চিকিৎসকের পরামর্শ নিন।"
+    },
+    {
+      "id": "edit-027",
+      "label": "All articles",
+      "kind": "text",
+      "value": "All articles"
+    },
+    {
+      "id": "edit-028",
+      "label": "সব আর্টিকেল",
+      "kind": "text",
+      "value": "সব আর্টিকেল"
+    },
+    {
+      "id": "edit-029",
+      "label": "Related condition",
+      "kind": "text",
+      "value": "Related condition"
+    },
+    {
+      "id": "edit-030",
+      "label": "সংশ্লিষ্ট রোগ",
+      "kind": "text",
+      "value": "সংশ্লিষ্ট রোগ"
+    },
+    {
+      "id": "edit-031",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-032",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    }
+  ]
+}

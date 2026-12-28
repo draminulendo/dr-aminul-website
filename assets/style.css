@@ -187,23 +187,6 @@ body{background:linear-gradient(180deg,#f7fbff 0%,#fff 24%,#f7fcfb 100%)}
 @media(prefers-reduced-motion:reduce){.patient-guide,.related-care-links a{transition:none}}
 
 
-/* Educational photo gallery: preserves the original supplied poster images */
-.photo-gallery-section{margin:3rem auto;padding:clamp(1.1rem,3vw,2.3rem);border-radius:24px;background:linear-gradient(135deg,#eef9fa,#f5f8ff 55%,#fff8ef);border:1px solid #dbe9ef}
-.photo-gallery-section .gallery-intro{max-width:780px;line-height:1.7;color:#415e6e}
-.poster-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:1.25rem}
-.poster-card{display:flex;flex-direction:column;min-width:0;text-decoration:none!important;border-radius:16px;overflow:hidden;background:#fff;border:1px solid #dbe7ee;box-shadow:0 5px 18px rgba(12,55,84,.08);transition:transform .18s ease,box-shadow .18s ease}
-.poster-card:hover,.poster-card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 28px rgba(12,55,84,.15)}
-.poster-card img{width:100%;height:260px;object-fit:contain;background:#f6fafc;display:block}
-.poster-caption{display:flex;gap:.4rem;align-items:center;justify-content:space-between;padding:.8rem .9rem;color:#183d59;font-weight:700;font-size:.91rem;line-height:1.4;min-height:65px}
-.poster-zoom{color:#087e8b;font-size:1.2rem}
-.gallery-action{display:inline-block;margin-top:1.2rem;background:#087e8b;color:white!important;border-radius:12px;padding:.8rem 1.15rem;font-weight:700;text-decoration:none!important}
-.gallery-action:hover{background:#08636e}
-.gallery-note{color:#4c6171;font-size:.9rem;line-height:1.65;margin-top:1rem}
-@media(max-width:960px){.poster-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:700px){.poster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.poster-card img{height:210px}.poster-caption{font-size:.82rem;padding:.65rem}}
-@media(max-width:380px){.poster-grid{grid-template-columns:1fr}.poster-card img{height:300px}}
-@media(prefers-reduced-motion:reduce){.poster-card{transition:none}}
-
 /* Expertise, trust visuals and FAQ refinements */
 .expertise-card{transition:transform .22s ease,box-shadow .22s ease}.expertise-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(12,70,85,.12)}
 .expertise-card h3{font-size:clamp(1rem,1.5vw,1.14rem);line-height:1.38}.expertise-card p{font-size:.94rem;line-height:1.75}

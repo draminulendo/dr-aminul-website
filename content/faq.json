@@ -89,6 +89,66 @@
         "en": "No. WhatsApp is for appointment-related communication, not emergency assessment. For unconsciousness, severe hypoglycaemia, chest pain, breathing difficulty or other emergencies, seek immediate emergency care.",
         "bn": "না। WhatsApp মূলত অ্যাপয়েন্টমেন্ট-সংক্রান্ত যোগাযোগের জন্য, জরুরি চিকিৎসার বিকল্প নয়। অজ্ঞান হওয়া, তীব্র হাইপোগ্লাইসেমিয়া, বুকে ব্যথা, শ্বাসকষ্ট বা অন্য জরুরি সমস্যায় দ্রুত জরুরি বিভাগে যান।"
       }
+    },
+    {
+      "question": {
+        "en": "What does HbA1c tell me?",
+        "bn": "HbA1c কী বোঝায়?"
+      },
+      "answer": {
+        "en": "It estimates average glucose over roughly 2–3 months. Targets are individualized and some blood disorders can affect the result.",
+        "bn": "এটি প্রায় ২–৩ মাসের গড় রক্তে গ্লুকোজের ধারণা দেয়। লক্ষ্য ব্যক্তিভেদে আলাদা এবং কিছু রক্তের রোগে ফল পরিবর্তিত হতে পারে।"
+      }
+    },
+    {
+      "question": {
+        "en": "Can I stop diabetes medicines when glucose improves?",
+        "bn": "সুগার ভালো হলে ডায়াবেটিসের ওষুধ বন্ধ করতে পারি?"
+      },
+      "answer": {
+        "en": "Do not stop medication independently. Improved glucose may reflect the success of your current treatment. Discuss safe adjustments at follow-up.",
+        "bn": "নিজে থেকে ওষুধ বন্ধ করবেন না। ভালো সুগার বর্তমান চিকিৎসার সুফল হতে পারে। ফলো-আপে নিরাপদ পরিবর্তন নিয়ে আলোচনা করুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Does every thyroid nodule need surgery?",
+        "bn": "থাইরয়েডে গুটি হলেই কি অপারেশন লাগে?"
+      },
+      "answer": {
+        "en": "No. Ultrasound findings, thyroid tests and sometimes needle sampling guide the decision. Many nodules only require monitoring.",
+        "bn": "না। আল্ট্রাসাউন্ড, থাইরয়েড পরীক্ষা এবং প্রয়োজনে সূচ দিয়ে নমুনা পরীক্ষা করে সিদ্ধান্ত নেওয়া হয়। অনেক গুটিতে শুধু ফলো-আপ যথেষ্ট।"
+      }
+    },
+    {
+      "question": {
+        "en": "What if my blood sugar becomes low?",
+        "bn": "রক্তে সুগার কমে গেলে কী করব?"
+      },
+      "answer": {
+        "en": "If awake and able to swallow, follow your low-glucose action plan. Severe confusion, seizure or unconsciousness requires emergency help; do not give food or drinks by mouth.",
+        "bn": "সচেতন ও গিলতে সক্ষম থাকলে সুগার কমে যাওয়ার জন্য নির্ধারিত পরিকল্পনা অনুসরণ করুন। তীব্র বিভ্রান্তি, খিঁচুনি বা অজ্ঞান হলে জরুরি সাহায্য নিন; মুখে খাবার বা পানীয় দেবেন না।"
+      }
+    },
+    {
+      "question": {
+        "en": "Is online consultation suitable for follow-up reports?",
+        "bn": "ফলো-আপ রিপোর্ট অনলাইনে দেখানো যাবে?"
+      },
+      "answer": {
+        "en": "Many stable follow-ups can be reviewed online. Have the reports, medication list and relevant home measurements ready.",
+        "bn": "অনেক স্থিতিশীল রোগের ফলো-আপ অনলাইনে করা যায়। রিপোর্ট, ওষুধের তালিকা এবং প্রাসঙ্গিক বাসার মাপ প্রস্তুত রাখুন।"
+      }
+    },
+    {
+      "question": {
+        "en": "Can irregular periods or excess facial hair be hormonal?",
+        "bn": "অনিয়মিত মাসিক বা মুখে অতিরিক্ত লোম কি হরমোনের সমস্যা?"
+      },
+      "answer": {
+        "en": "Hormonal conditions including PCOS can cause these symptoms, but other causes are possible. A clinical assessment guides the appropriate tests.",
+        "bn": "PCOS-সহ হরমোনের বিভিন্ন সমস্যায় এমন হতে পারে, তবে অন্য কারণও রয়েছে। চিকিৎসকের মূল্যায়ন অনুযায়ী পরীক্ষা করা হয়।"
+      }
     }
   ]
 }

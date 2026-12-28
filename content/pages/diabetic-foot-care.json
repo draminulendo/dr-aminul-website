@@ -179,6 +179,30 @@
       "label": "অ্যাপয়েন্টমেন্ট",
       "kind": "text",
       "value": "অ্যাপয়েন্টমেন্ট"
+    },
+    {
+      "id": "edit-031",
+      "label": "Why foot care matters",
+      "kind": "text",
+      "value": "Why foot care matters"
+    },
+    {
+      "id": "edit-032",
+      "label": "পায়ের যত্ন কেন গুরুত্বপূর্ণ",
+      "kind": "text",
+      "value": "পায়ের যত্ন কেন গুরুত্বপূর্ণ"
+    },
+    {
+      "id": "edit-033",
+      "label": "Diabetes can reduce sensation and circulation in the feet, so injury may go unnoticed. Arrange regul",
+      "kind": "text",
+      "value": "Diabetes can reduce sensation and circulation in the feet, so injury may go unnoticed. Arrange regular professional foot assessment; do not walk barefoot. Ask for help trimming nails if vision or sensation is poor."
+    },
+    {
+      "id": "edit-034",
+      "label": "ডায়াবেটিসে পায়ের অনুভূতি ও রক্ত চলাচল কমতে পারে, ফলে ক্ষত টের না-ও পাওয়া যায়। নিয়মিত পা পরীক্ষা",
+      "kind": "text",
+      "value": "ডায়াবেটিসে পায়ের অনুভূতি ও রক্ত চলাচল কমতে পারে, ফলে ক্ষত টের না-ও পাওয়া যায়। নিয়মিত পা পরীক্ষা করান; খালি পায়ে হাঁটবেন না। দৃষ্টি বা অনুভূতি কম হলে নখ কাটতে সাহায্য নিন।"
     }
   ]
 }

@@ -1,0 +1,196 @@
+{
+  "items": [
+    {
+      "id": "edit-001",
+      "label": "Health articles",
+      "kind": "text",
+      "value": "Health articles"
+    },
+    {
+      "id": "edit-002",
+      "label": "স্বাস্থ্য আর্টিকেল",
+      "kind": "text",
+      "value": "স্বাস্থ্য আর্টিকেল"
+    },
+    {
+      "id": "edit-003",
+      "label": "A practical diabetes care checklist",
+      "kind": "text",
+      "value": "A practical diabetes care checklist"
+    },
+    {
+      "id": "edit-004",
+      "label": "ডায়াবেটিসের নিয়মিত যত্নের চেকলিস্ট",
+      "kind": "text",
+      "value": "ডায়াবেটিসের নিয়মিত যত্নের চেকলিস্ট"
+    },
+    {
+      "id": "edit-005",
+      "label": "Plan your routine health checks and follow-up.",
+      "kind": "text",
+      "value": "Plan your routine health checks and follow-up."
+    },
+    {
+      "id": "edit-006",
+      "label": "নিয়মিত স্বাস্থ্য পরীক্ষা ও ফলো-আপের পরিকল্পনা করুন।",
+      "kind": "text",
+      "value": "নিয়মিত স্বাস্থ্য পরীক্ষা ও ফলো-আপের পরিকল্পনা করুন।"
+    },
+    {
+      "id": "edit-007",
+      "label": "Daily habits",
+      "kind": "text",
+      "value": "Daily habits"
+    },
+    {
+      "id": "edit-008",
+      "label": "প্রতিদিনের অভ্যাস",
+      "kind": "text",
+      "value": "প্রতিদিনের অভ্যাস"
+    },
+    {
+      "id": "edit-009",
+      "label": "Take prescribed medicines, check glucose as advised, and inspect both feet daily. Choose enjoyable p",
+      "kind": "text",
+      "value": "Take prescribed medicines, check glucose as advised, and inspect both feet daily. Choose enjoyable physical activity consistent with your health and balanced meals. Avoid tobacco."
+    },
+    {
+      "id": "edit-010",
+      "label": "নির্ধারিত ওষুধ খান, পরামর্শমতো সুগার মাপুন এবং প্রতিদিন দুই পা পরীক্ষা করুন। স্বাস্থ্যের উপযোগী আনন্",
+      "kind": "text",
+      "value": "নির্ধারিত ওষুধ খান, পরামর্শমতো সুগার মাপুন এবং প্রতিদিন দুই পা পরীক্ষা করুন। স্বাস্থ্যের উপযোগী আনন্দদায়ক শারীরিক পরিশ্রম ও সুষম খাবার বেছে নিন। তামাক পরিহার করুন।"
+    },
+    {
+      "id": "edit-011",
+      "label": "At regular visits",
+      "kind": "text",
+      "value": "At regular visits"
+    },
+    {
+      "id": "edit-012",
+      "label": "নিয়মিত সাক্ষাতে",
+      "kind": "text",
+      "value": "নিয়মিত সাক্ষাতে"
+    },
+    {
+      "id": "edit-013",
+      "label": "Review glucose readings, blood pressure, medication safety, low sugars and any new symptoms. HbA1c i",
+      "kind": "text",
+      "value": "Review glucose readings, blood pressure, medication safety, low sugars and any new symptoms. HbA1c is often checked every three months when treatment changes or targets are not met, and at least twice a year when stable."
+    },
+    {
+      "id": "edit-014",
+      "label": "সুগারের রেকর্ড, রক্তচাপ, ওষুধের নিরাপত্তা, সুগার কমা ও নতুন উপসর্গ পর্যালোচনা করুন। চিকিৎসা পরিবর্তন",
+      "kind": "text",
+      "value": "সুগারের রেকর্ড, রক্তচাপ, ওষুধের নিরাপত্তা, সুগার কমা ও নতুন উপসর্গ পর্যালোচনা করুন। চিকিৎসা পরিবর্তন বা লক্ষ্য পূরণ না হলে সাধারণত প্রতি তিন মাসে HbA1c করা হয়; স্থিতিশীল থাকলে বছরে অন্তত দুইবার।"
+    },
+    {
+      "id": "edit-015",
+      "label": "Kidneys, eyes and feet",
+      "kind": "text",
+      "value": "Kidneys, eyes and feet"
+    },
+    {
+      "id": "edit-016",
+      "label": "কিডনি, চোখ ও পা",
+      "kind": "text",
+      "value": "কিডনি, চোখ ও পা"
+    },
+    {
+      "id": "edit-017",
+      "label": "Ask about urine albumin and estimated kidney function, retinal screening and a comprehensive foot as",
+      "kind": "text",
+      "value": "Ask about urine albumin and estimated kidney function, retinal screening and a comprehensive foot assessment. Recommended timing depends on diabetes type, duration and previous results."
+    },
+    {
+      "id": "edit-018",
+      "label": "প্রস্রাবের অ্যালবুমিন ও কিডনির কার্যক্ষমতা, চোখের রেটিনা পরীক্ষা এবং পায়ের পূর্ণাঙ্গ পরীক্ষা সম্পর্",
+      "kind": "text",
+      "value": "প্রস্রাবের অ্যালবুমিন ও কিডনির কার্যক্ষমতা, চোখের রেটিনা পরীক্ষা এবং পায়ের পূর্ণাঙ্গ পরীক্ষা সম্পর্কে জেনে নিন। ডায়াবেটিসের ধরন, সময়কাল ও আগের ফল অনুযায়ী সময় নির্ধারিত হয়।"
+    },
+    {
+      "id": "edit-019",
+      "label": "Bring a checklist to your visit",
+      "kind": "text",
+      "value": "Bring a checklist to your visit"
+    },
+    {
+      "id": "edit-020",
+      "label": "ডাক্তার দেখানোর সময় তালিকা আনুন",
+      "kind": "text",
+      "value": "ডাক্তার দেখানোর সময় তালিকা আনুন"
+    },
+    {
+      "id": "edit-021",
+      "label": "Bring previous reports, treatment list, glucose records, and questions. Review your vaccination and ",
+      "kind": "text",
+      "value": "Bring previous reports, treatment list, glucose records, and questions. Review your vaccination and cardiovascular risk plan with your care team."
+    },
+    {
+      "id": "edit-022",
+      "label": "আগের রিপোর্ট, ওষুধের তালিকা, সুগারের রেকর্ড ও প্রশ্ন নিয়ে আসুন। টিকা এবং হৃদরোগের ঝুঁকি কমানোর পরিক",
+      "kind": "text",
+      "value": "আগের রিপোর্ট, ওষুধের তালিকা, সুগারের রেকর্ড ও প্রশ্ন নিয়ে আসুন। টিকা এবং হৃদরোগের ঝুঁকি কমানোর পরিকল্পনা চিকিৎসকের সঙ্গে পর্যালোচনা করুন।"
+    },
+    {
+      "id": "edit-023",
+      "label": "Reference",
+      "kind": "text",
+      "value": "Reference"
+    },
+    {
+      "id": "edit-024",
+      "label": "রেফারেন্স",
+      "kind": "text",
+      "value": "রেফারেন্স"
+    },
+    {
+      "id": "edit-025",
+      "label": "General education; individual care requires a clinician.",
+      "kind": "text",
+      "value": "General education; individual care requires a clinician."
+    },
+    {
+      "id": "edit-026",
+      "label": "সাধারণ স্বাস্থ্যতথ্য; ব্যক্তিগত চিকিৎসার জন্য চিকিৎসকের পরামর্শ নিন।",
+      "kind": "text",
+      "value": "সাধারণ স্বাস্থ্যতথ্য; ব্যক্তিগত চিকিৎসার জন্য চিকিৎসকের পরামর্শ নিন।"
+    },
+    {
+      "id": "edit-027",
+      "label": "All articles",
+      "kind": "text",
+      "value": "All articles"
+    },
+    {
+      "id": "edit-028",
+      "label": "সব আর্টিকেল",
+      "kind": "text",
+      "value": "সব আর্টিকেল"
+    },
+    {
+      "id": "edit-029",
+      "label": "Related condition",
+      "kind": "text",
+      "value": "Related condition"
+    },
+    {
+      "id": "edit-030",
+      "label": "সংশ্লিষ্ট রোগ",
+      "kind": "text",
+      "value": "সংশ্লিষ্ট রোগ"
+    },
+    {
+      "id": "edit-031",
+      "label": "Book appointment",
+      "kind": "text",
+      "value": "Book appointment"
+    },
+    {
+      "id": "edit-032",
+      "label": "অ্যাপয়েন্টমেন্ট",
+      "kind": "text",
+      "value": "অ্যাপয়েন্টমেন্ট"
+    }
+  ]
+}
