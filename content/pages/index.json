@@ -1508,15 +1508,15 @@
     },
     {
       "id": "edit-246",
-      "label": "Glucose diary",
+      "label": "Diabetes measurement chart/diary",
       "kind": "text",
-      "value": "Glucose diary"
+      "value": "Diabetes measurement chart/diary"
     },
     {
       "id": "edit-247",
-      "label": "ব্লাড সুগার ডায়েরি",
+      "label": "ডায়াবেটিস মাপার চার্ট/ডায়েরি",
       "kind": "text",
-      "value": "ব্লাড সুগার ডায়েরি"
+      "value": "ডায়াবেটিস মাপার চার্ট/ডায়েরি"
     },
     {
       "id": "edit-248",
@@ -1532,15 +1532,15 @@
     },
     {
       "id": "edit-250",
-      "label": "Blood pressure log",
+      "label": "Blood pressure measurement chart",
       "kind": "text",
-      "value": "Blood pressure log"
+      "value": "Blood pressure measurement chart"
     },
     {
       "id": "edit-251",
-      "label": "রক্তচাপ রেকর্ড চার্ট",
+      "label": "রক্তচাপ/প্রেশার মাপার চার্ট",
       "kind": "text",
-      "value": "রক্তচাপ রেকর্ড চার্ট"
+      "value": "রক্তচাপ/প্রেশার মাপার চার্ট"
     },
     {
       "id": "edit-252",

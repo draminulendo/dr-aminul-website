@@ -141,3 +141,15 @@ html[lang=bn] .home-page h1,html[lang=bn] .home-page h2,html[lang=bn] .home-page
  .learning-figure .learning-step p{font-size:14px!important}
 }
 @media(max-width:365px){.home-page .stats .w{grid-template-columns:repeat(2,minmax(0,1fr))}.home-page #care .expertise-grid .expertise-card{padding:9px!important}.learning-illustration{width:82px}}
+
+
+/* Make the final contact actions readable against the teal banner and reduce conference imagery. */
+.home-page #final-cta .btn.alt{color:#FFFFFF!important;background:#164C5B!important;border:2px solid #F1FFFF!important;box-shadow:0 2px 6px #08283025}
+.home-page #final-cta .btn.alt[href^="https://wa.me/"]{background:#146B40!important;border-color:#C3FBE0!important}
+.home-page #final-cta .btn.alt:hover,.home-page #final-cta .btn.alt:focus-visible{background:#FFFFFF!important;color:#124A4C!important;outline-offset:3px}
+#conference .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:920px;margin-inline:auto;align-items:start}
+#conference .gal figure:first-child{grid-column:auto!important}
+#conference .gal figure{min-width:0}
+#conference .gal img{width:100%;height:auto;max-height:210px;object-fit:contain;object-position:center;border-radius:10px}
+#conference .gal figcaption{font-size:12px;line-height:1.5;color:var(--mute)}
+@media(max-width:680px){#conference .gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#conference .gal img{max-height:145px}.home-page #final-cta .btn.alt{margin-top:8px}}
