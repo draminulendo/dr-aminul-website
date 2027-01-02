@@ -107,3 +107,16 @@
 #book .ch a:focus-visible{outline:3px solid #209e9e;outline-offset:3px}
 @media(max-width:700px){#book>.grid{grid-template-columns:1fr!important;gap:14px!important}#book>.grid .card.ch{padding:16px!important;gap:11px}#book .ch .chamber-head{min-height:76px;padding-bottom:10px}#book .ch .chamber-logo{height:60px!important}#book .ch .ch-address{min-height:0}#book .ch .tag{padding:5px 8px!important}}
 @media(max-width:350px){#book .ch .ch-phones{grid-template-columns:1fr}#book .ch .ch-actions .call{font-size:12px!important}}
+
+/* Compact FAQ and training institutions */
+#faq .faq-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px;align-items:start}
+#faq .faq-list .faq-item summary{padding:10px 11px!important;font-size:14px!important;line-height:1.4;min-height:48px}
+#faq .faq-list .faq-item[open]{grid-column:span 1}
+.training-logos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.training-logo-card{display:flex;gap:14px;align-items:center;min-width:0;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:0 3px 12px #153b4d09;min-height:86px}
+.training-logo-card img{display:block;width:120px;max-width:44%;height:68px;object-fit:contain;background:#fff;border-radius:5px;flex:none}
+.training-logo-card:first-child img{width:74px}
+.training-logo-card strong{display:block;font-size:15px;line-height:1.35;color:var(--acc)}
+.training-logo-card span{font-size:13px;color:var(--mute)}
+@media(max-width:700px){#faq .faq-list{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px}#faq .faq-list .faq-item[open]{grid-column:1/-1}#faq .faq-list .faq-item summary{padding:9px!important;font-size:13px!important}.training-logos{gap:8px}.training-logo-card{padding:10px;flex-direction:column;text-align:center;gap:5px;min-height:100px}.training-logo-card img{width:100%;max-width:100%;height:52px}.training-logo-card strong{font-size:13px}.training-logo-card span{font-size:12px}}
+@media(max-width:339px){#faq .faq-list{grid-template-columns:1fr!important}}

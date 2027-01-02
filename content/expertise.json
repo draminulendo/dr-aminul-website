@@ -2,7 +2,7 @@
   "expertise": [
     {
       "id": "cond-diabetes",
-      "image": "assets/photos/glucose.webp",
+      "image": "assets/photos/insulin.webp",
       "page": "diabetes.html",
       "title": {
         "en": "Diabetes, Insulin & Long-term Complication Prevention",
@@ -28,7 +28,7 @@
     },
     {
       "id": "cond-pcos",
-      "image": "assets/photos/pcos.webp",
+      "image": "assets/photos/consult.webp",
       "page": "pcos.html",
       "title": {
         "en": "PMOS (PCOS), Menstrual Irregularity & Reproductive Hormones",
@@ -80,7 +80,7 @@
     },
     {
       "id": "cond-adrenal",
-      "image": "assets/photos/brain.webp",
+      "image": "assets/photos/physical.webp",
       "page": "adrenal.html",
       "title": {
         "en": "Pituitary, Adrenal & Complex Hormone Disorders",
@@ -106,7 +106,7 @@
     },
     {
       "id": "cond-menopause",
-      "image": "assets/photos/female.webp",
+      "image": "assets/photos/walking.webp",
       "page": "menopause.html",
       "title": {
         "en": "Menopause, Ovarian Hormones & Women’s Midlife Health",

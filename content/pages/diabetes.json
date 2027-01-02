@@ -1210,7 +1210,7 @@
       "id": "edit-186",
       "label": "Clinical illustration: cell",
       "kind": "image",
-      "value": "assets/photos/glucose.webp"
+      "value": "assets/photos/insulin.webp"
     },
     {
       "id": "edit-187",
@@ -1228,7 +1228,7 @@
       "id": "edit-189",
       "label": "Clinical illustration: pressure",
       "kind": "image",
-      "value": "assets/photos/pressure.webp"
+      "value": "assets/photos/bp-check.webp"
     },
     {
       "id": "edit-190",

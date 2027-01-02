@@ -1186,7 +1186,7 @@
       "id": "edit-182",
       "label": "Clinical illustration: report",
       "kind": "image",
-      "value": "assets/photos/blood.webp"
+      "value": "assets/photos/physical.webp"
     },
     {
       "id": "edit-183",
@@ -1198,7 +1198,7 @@
       "id": "edit-184",
       "label": "Clinical illustration: heart",
       "kind": "image",
-      "value": "assets/photos/pressure.webp"
+      "value": "assets/photos/bp-check.webp"
     }
   ]
 }

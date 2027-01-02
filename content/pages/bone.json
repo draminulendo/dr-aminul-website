@@ -1126,7 +1126,7 @@
       "id": "edit-172",
       "label": "Clinical illustration: fracture",
       "kind": "image",
-      "value": "assets/photos/fracture.webp"
+      "value": "assets/photos/consult.webp"
     },
     {
       "id": "edit-173",
@@ -1138,7 +1138,7 @@
       "id": "edit-174",
       "label": "Clinical illustration: fall",
       "kind": "image",
-      "value": "assets/photos/dxa.webp"
+      "value": "assets/photos/walking.webp"
     }
   ]
 }
