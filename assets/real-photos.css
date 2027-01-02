@@ -1,0 +1,15 @@
+
+/* Real clinical photography, shared across the homepage and patient guides. */
+.home-page #care .expertise-grid .expertise-card>img[data-photo-kind]{width:100%!important;height:66px!important;object-fit:cover!important;padding:0!important;border-radius:9px!important}
+.home-page #care .expertise-grid .expertise-card>img[data-photo-kind="scan"],img.article-cover[data-photo-kind="scan"]{object-fit:contain!important;background:#eef4f5!important}
+.home-page #care .expertise-grid .expertise-card:has(>img[data-photo-kind]){grid-template-columns:76px minmax(0,1fr)!important}
+img[data-photo-kind]{object-fit:contain}
+.condition-visual img[data-photo-kind]{border-radius:12px;object-fit:contain!important}
+img.clinical-cover[data-photo-kind]{max-height:290px!important;object-fit:contain!important;border-radius:12px}
+.real-photo-credit{font-size:12px;text-align:center;padding:12px;color:#526b78}
+.real-photo-credit a{color:inherit;text-decoration:underline}
+.photo-credits-page{margin:auto;max-width:900px;padding:24px;line-height:1.6}
+.photo-credits-list{padding:0;list-style:none;display:grid;gap:14px}
+.photo-credits-list li{display:flex;align-items:center;gap:18px;border:1px solid #dcebed;border-radius:12px;padding:12px}
+.photo-credits-list img{width:100px;height:76px;object-fit:contain;border-radius:8px;background:#edf6f8}
+@media(max-width:650px){.home-page #care .expertise-grid .expertise-card:has(>img[data-photo-kind]){grid-template-columns:58px minmax(0,1fr)!important}.home-page #care .expertise-grid .expertise-card>img[data-photo-kind]{width:58px!important;height:54px!important}}

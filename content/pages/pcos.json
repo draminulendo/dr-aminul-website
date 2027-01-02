@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "PCOS and ovarian function",
       "kind": "image",
-      "value": "assets/medical-pcos.svg"
+      "value": "assets/photos/pcos.webp"
     },
     {
       "id": "edit-016",
@@ -1132,37 +1132,37 @@
       "id": "edit-173",
       "label": "Clinical illustration: ovary",
       "kind": "image",
-      "value": "assets/clinical/ovary.webp"
+      "value": "assets/photos/pcos.webp"
     },
     {
       "id": "edit-174",
       "label": "Clinical illustration: hair",
       "kind": "image",
-      "value": "assets/clinical/hair.webp"
+      "value": "assets/photos/female.webp"
     },
     {
       "id": "edit-175",
       "label": "Clinical illustration: blood",
       "kind": "image",
-      "value": "assets/clinical/blood.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-176",
       "label": "Clinical illustration: report",
       "kind": "image",
-      "value": "assets/clinical/report.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-177",
       "label": "Clinical illustration: calendar",
       "kind": "image",
-      "value": "assets/clinical/calendar.webp"
+      "value": "assets/photos/calendar.webp"
     },
     {
       "id": "edit-178",
       "label": "Clinical illustration: heart",
       "kind": "image",
-      "value": "assets/clinical/heart.webp"
+      "value": "assets/photos/pressure.webp"
     }
   ]
 }

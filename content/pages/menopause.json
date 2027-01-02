@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "Menopause and midlife health",
       "kind": "image",
-      "value": "assets/medical-menopause.svg"
+      "value": "assets/photos/female.webp"
     },
     {
       "id": "edit-016",
@@ -1132,37 +1132,37 @@
       "id": "edit-173",
       "label": "Clinical illustration: ovary",
       "kind": "image",
-      "value": "assets/clinical/ovary.webp"
+      "value": "assets/photos/female.webp"
     },
     {
       "id": "edit-174",
       "label": "Clinical illustration: calendar",
       "kind": "image",
-      "value": "assets/clinical/calendar.webp"
+      "value": "assets/photos/calendar.webp"
     },
     {
       "id": "edit-175",
       "label": "Clinical illustration: symptoms",
       "kind": "image",
-      "value": "assets/clinical/symptoms.webp"
+      "value": "assets/photos/female.webp"
     },
     {
       "id": "edit-176",
       "label": "Clinical illustration: chat",
       "kind": "image",
-      "value": "assets/clinical/chat.webp"
+      "value": "assets/photos/female.webp"
     },
     {
       "id": "edit-177",
       "label": "Clinical illustration: heart",
       "kind": "image",
-      "value": "assets/clinical/heart.webp"
+      "value": "assets/photos/pressure.webp"
     },
     {
       "id": "edit-178",
       "label": "Clinical illustration: report",
       "kind": "image",
-      "value": "assets/clinical/report.webp"
+      "value": "assets/photos/blood.webp"
     }
   ]
 }

@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "Male reproductive and hormonal health",
       "kind": "image",
-      "value": "assets/medical-mens.svg"
+      "value": "assets/photos/male.webp"
     },
     {
       "id": "edit-016",
@@ -1168,37 +1168,37 @@
       "id": "edit-179",
       "label": "Clinical illustration: brain",
       "kind": "image",
-      "value": "assets/clinical/brain.webp"
+      "value": "assets/photos/brain.webp"
     },
     {
       "id": "edit-180",
       "label": "Clinical illustration: testes",
       "kind": "image",
-      "value": "assets/clinical/testes.webp"
+      "value": "assets/photos/male.webp"
     },
     {
       "id": "edit-181",
       "label": "Clinical illustration: feedback",
       "kind": "image",
-      "value": "assets/clinical/feedback.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-182",
       "label": "Clinical illustration: report",
       "kind": "image",
-      "value": "assets/clinical/report.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-183",
       "label": "Clinical illustration: tube",
       "kind": "image",
-      "value": "assets/clinical/tube.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-184",
       "label": "Clinical illustration: heart",
       "kind": "image",
-      "value": "assets/clinical/heart.webp"
+      "value": "assets/photos/pressure.webp"
     }
   ]
 }

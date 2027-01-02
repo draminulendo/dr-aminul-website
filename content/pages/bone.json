@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "Bone structure and osteoporosis",
       "kind": "image",
-      "value": "assets/medical-bone.svg"
+      "value": "assets/photos/dxa.webp"
     },
     {
       "id": "edit-016",
@@ -1108,37 +1108,37 @@
       "id": "edit-169",
       "label": "Clinical illustration: remodel",
       "kind": "image",
-      "value": "assets/clinical/remodel.webp"
+      "value": "assets/photos/dxa.webp"
     },
     {
       "id": "edit-170",
       "label": "Clinical illustration: bone",
       "kind": "image",
-      "value": "assets/clinical/bone.webp"
+      "value": "assets/photos/dxa.webp"
     },
     {
       "id": "edit-171",
       "label": "Clinical illustration: weakbone",
       "kind": "image",
-      "value": "assets/clinical/weakbone.webp"
+      "value": "assets/photos/fracture.webp"
     },
     {
       "id": "edit-172",
       "label": "Clinical illustration: fracture",
       "kind": "image",
-      "value": "assets/clinical/fracture.webp"
+      "value": "assets/photos/fracture.webp"
     },
     {
       "id": "edit-173",
       "label": "Clinical illustration: dxa",
       "kind": "image",
-      "value": "assets/clinical/dxa.webp"
+      "value": "assets/photos/dxa.webp"
     },
     {
       "id": "edit-174",
       "label": "Clinical illustration: fall",
       "kind": "image",
-      "value": "assets/clinical/fall.webp"
+      "value": "assets/photos/dxa.webp"
     }
   ]
 }

@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "Metabolic health and fatty liver",
       "kind": "image",
-      "value": "assets/medical-obesity.svg"
+      "value": "assets/photos/waist.webp"
     },
     {
       "id": "edit-016",
@@ -1120,37 +1120,37 @@
       "id": "edit-171",
       "label": "Clinical illustration: brain",
       "kind": "image",
-      "value": "assets/clinical/brain.webp"
+      "value": "assets/photos/brain.webp"
     },
     {
       "id": "edit-172",
       "label": "Clinical illustration: foodsleep",
       "kind": "image",
-      "value": "assets/clinical/foodsleep.webp"
+      "value": "assets/photos/food.webp"
     },
     {
       "id": "edit-173",
       "label": "Clinical illustration: pill",
       "kind": "image",
-      "value": "assets/clinical/pill.webp"
+      "value": "assets/photos/male.webp"
     },
     {
       "id": "edit-174",
       "label": "Clinical illustration: waist",
       "kind": "image",
-      "value": "assets/clinical/waist.webp"
+      "value": "assets/photos/waist.webp"
     },
     {
       "id": "edit-175",
       "label": "Clinical illustration: pressure",
       "kind": "image",
-      "value": "assets/clinical/pressure.webp"
+      "value": "assets/photos/pressure.webp"
     },
     {
       "id": "edit-176",
       "label": "Clinical illustration: liver",
       "kind": "image",
-      "value": "assets/clinical/liver.webp"
+      "value": "assets/photos/liver.webp"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "expertise": [
     {
       "id": "cond-diabetes",
-      "image": "assets/expertise-diabetes.svg",
+      "image": "assets/photos/glucose.webp",
       "page": "diabetes.html",
       "title": {
         "en": "Diabetes, Insulin & Long-term Complication Prevention",
@@ -15,7 +15,7 @@
     },
     {
       "id": "cond-thyroid",
-      "image": "assets/expertise-thyroid.svg",
+      "image": "assets/photos/thyroid.webp",
       "page": "thyroid.html",
       "title": {
         "en": "Thyroid Disorders & Thyroid Care in Pregnancy",
@@ -28,7 +28,7 @@
     },
     {
       "id": "cond-pcos",
-      "image": "assets/expertise-pcos.svg",
+      "image": "assets/photos/pcos.webp",
       "page": "pcos.html",
       "title": {
         "en": "PMOS (PCOS), Menstrual Irregularity & Reproductive Hormones",
@@ -41,7 +41,7 @@
     },
     {
       "id": "cond-obesity",
-      "image": "assets/expertise-obesity.svg",
+      "image": "assets/photos/waist.webp",
       "page": "obesity.html",
       "title": {
         "en": "Obesity, Fatty Liver & Metabolic Health",
@@ -54,7 +54,7 @@
     },
     {
       "id": "cond-mens",
-      "image": "assets/expertise-mens.svg",
+      "image": "assets/photos/male.webp",
       "page": "mens.html",
       "title": {
         "en": "Men’s Hormonal & Sexual Health",
@@ -67,7 +67,7 @@
     },
     {
       "id": "cond-bone",
-      "image": "assets/expertise-bone.svg",
+      "image": "assets/photos/dxa.webp",
       "page": "bone.html",
       "title": {
         "en": "Osteoporosis, Calcium & Bone Health",
@@ -80,7 +80,7 @@
     },
     {
       "id": "cond-adrenal",
-      "image": "assets/expertise-adrenal.svg",
+      "image": "assets/photos/brain.webp",
       "page": "adrenal.html",
       "title": {
         "en": "Pituitary, Adrenal & Complex Hormone Disorders",
@@ -93,7 +93,7 @@
     },
     {
       "id": "cond-growth",
-      "image": "assets/expertise-growth.svg",
+      "image": "assets/photos/growth.webp",
       "page": "growth.html",
       "title": {
         "en": "Childhood Growth, Puberty & Hormonal Development",
@@ -106,7 +106,7 @@
     },
     {
       "id": "cond-menopause",
-      "image": "assets/expertise-menopause.svg",
+      "image": "assets/photos/female.webp",
       "page": "menopause.html",
       "title": {
         "en": "Menopause, Ovarian Hormones & Women’s Midlife Health",

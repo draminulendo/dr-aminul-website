@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "Thyroid gland and hormone function",
       "kind": "image",
-      "value": "assets/medical-thyroid.svg"
+      "value": "assets/photos/thyroid.webp"
     },
     {
       "id": "edit-016",
@@ -1168,37 +1168,37 @@
       "id": "edit-179",
       "label": "Clinical illustration: brain",
       "kind": "image",
-      "value": "assets/clinical/brain.webp"
+      "value": "assets/photos/brain.webp"
     },
     {
       "id": "edit-180",
       "label": "Clinical illustration: thyroid",
       "kind": "image",
-      "value": "assets/clinical/thyroid.webp"
+      "value": "assets/photos/thyroid.webp"
     },
     {
       "id": "edit-181",
       "label": "Clinical illustration: feedback",
       "kind": "image",
-      "value": "assets/clinical/feedback.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-182",
       "label": "Clinical illustration: thyroidlow",
       "kind": "image",
-      "value": "assets/clinical/thyroidlow.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-183",
       "label": "Clinical illustration: thyroidhigh",
       "kind": "image",
-      "value": "assets/clinical/thyroidhigh.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-184",
       "label": "Clinical illustration: thyroidnodule",
       "kind": "image",
-      "value": "assets/clinical/thyroidnodule.webp"
+      "value": "assets/photos/thyroid.webp"
     }
   ]
 }

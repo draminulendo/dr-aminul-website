@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "Child growth and puberty",
       "kind": "image",
-      "value": "assets/medical-growth.svg"
+      "value": "assets/photos/growth.webp"
     },
     {
       "id": "edit-016",
@@ -1108,37 +1108,37 @@
       "id": "edit-169",
       "label": "Clinical illustration: height",
       "kind": "image",
-      "value": "assets/clinical/height.webp"
+      "value": "assets/photos/growth.webp"
     },
     {
       "id": "edit-170",
       "label": "Clinical illustration: chart",
       "kind": "image",
-      "value": "assets/clinical/chart.webp"
+      "value": "assets/photos/growth.webp"
     },
     {
       "id": "edit-171",
       "label": "Clinical illustration: chart",
       "kind": "image",
-      "value": "assets/clinical/chart.webp"
+      "value": "assets/photos/growth.webp"
     },
     {
       "id": "edit-172",
       "label": "Clinical illustration: family",
       "kind": "image",
-      "value": "assets/clinical/family.webp"
+      "value": "assets/photos/growth.webp"
     },
     {
       "id": "edit-173",
       "label": "Clinical illustration: puberty",
       "kind": "image",
-      "value": "assets/clinical/puberty.webp"
+      "value": "assets/photos/growth.webp"
     },
     {
       "id": "edit-174",
       "label": "Clinical illustration: tube",
       "kind": "image",
-      "value": "assets/clinical/tube.webp"
+      "value": "assets/photos/blood.webp"
     }
   ]
 }

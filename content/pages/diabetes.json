@@ -148,7 +148,7 @@
       "id": "edit-015",
       "label": "Diabetes and glucose regulation",
       "kind": "image",
-      "value": "assets/medical-diabetes.svg"
+      "value": "assets/photos/glucose.webp"
     },
     {
       "id": "edit-016",
@@ -1204,37 +1204,37 @@
       "id": "edit-185",
       "label": "Clinical illustration: food",
       "kind": "image",
-      "value": "assets/clinical/food.webp"
+      "value": "assets/photos/food.webp"
     },
     {
       "id": "edit-186",
       "label": "Clinical illustration: cell",
       "kind": "image",
-      "value": "assets/clinical/cell.webp"
+      "value": "assets/photos/glucose.webp"
     },
     {
       "id": "edit-187",
       "label": "Clinical illustration: glucose",
       "kind": "image",
-      "value": "assets/clinical/glucose.webp"
+      "value": "assets/photos/glucose.webp"
     },
     {
       "id": "edit-188",
       "label": "Clinical illustration: blood",
       "kind": "image",
-      "value": "assets/clinical/blood.webp"
+      "value": "assets/photos/blood.webp"
     },
     {
       "id": "edit-189",
       "label": "Clinical illustration: pressure",
       "kind": "image",
-      "value": "assets/clinical/pressure.webp"
+      "value": "assets/photos/pressure.webp"
     },
     {
       "id": "edit-190",
       "label": "Clinical illustration: screen",
       "kind": "image",
-      "value": "assets/clinical/screen.webp"
+      "value": "assets/photos/foot.webp"
     }
   ]
 }
