@@ -14,36 +14,41 @@
     if(!response.ok)throw Error('Cannot load '+name);
     return (await response.json())[name];
   };
-  const setLinks=(container,links)=>{
-    if(!container || !Array.isArray(links))return;
-    container.replaceChildren();
-    for(const link of links){
-      if(!link || !link.label || !link.url)continue;
-      const href=String(link.url).trim();
-      if(!/^(https:\/\/|mailto:|tel:)/i.test(href))continue;
-      const a=document.createElement('a');a.className='call';a.href=href;
-      if(href.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer'}
-      a.textContent=link.label;container.appendChild(a);
-    }
+  const bilingual=(en,bn)=>{
+    const box=document.createElement('span');
+    for(const [lang,text] of [['en',en],['bn',bn]]){const el=document.createElement('span');el.className=lang;el.lang=lang;el.textContent=text||'';box.append(el)}
+    return box;
   };
+  const chIcon=(symbol)=>{const el=document.createElement('span');el.className='ch-icon';el.setAttribute('aria-hidden','true');el.textContent=symbol;return el};
+  const makeLink=(href,label,symbol,bn)=>{const a=document.createElement('a');a.className='call';a.href=href;if(href.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer'};a.append(chIcon(symbol));if(bn)a.append(bilingual(label,bn));else{const t=document.createElement('span');t.textContent=label;a.append(t)}return a};
   async function updateChambers(){
     const entries=await fetchContent('chambers');
     if(!Array.isArray(entries))return;
     const grid=document.querySelector('#book > .grid');
     if(!grid)return;
-    grid.replaceChildren();
+    const frag=document.createDocumentFragment();
     for(const item of entries){
       const c=document.createElement('article');c.className='card ch';
-      const tag=document.createElement('span');tag.className='tag';
-      tag.innerHTML='<span class="en"></span><span class="bn"></span>';enbn(tag,item.area);
-      const h=document.createElement('h3');setText(h,item.name);
-      const p=document.createElement('p');p.className='ch-address';p.textContent='📍 '+(item.address||'');
-      const hours=document.createElement('p');hours.className='ch-hours';hours.innerHTML='🕒 <span class="en"></span><span class="bn"></span>';enbn(hours,item.hours);
-      const links=document.createElement('div');links.className='calls';setLinks(links,item.links);
       const head=document.createElement('div');head.className='chamber-head';
-      if(/^assets\/brands\/[a-z0-9_.-]+\.(svg|png|webp|jpe?g)$/i.test(item.logo||'')){const img=document.createElement('img');img.className='chamber-logo';img.src=item.logo;img.alt=item.name+' logo';img.width=220;img.height=64;head.append(img)}else{const label=document.createElement('div');label.className='chamber-nameplate';label.textContent=item.name;head.append(label)}
-      head.append(tag);c.append(head,h,p,hours,links);grid.appendChild(c);
+      if(/^assets\/brands\/[a-z0-9_.-]+\.(svg|png|webp|jpe?g)$/i.test(item.logo||'')){const img=document.createElement('img');img.className='chamber-logo';img.src=item.logo;img.alt=item.name+' logo';img.width=220;img.height=70;head.append(img)}else{const label=document.createElement('div');label.className='chamber-nameplate';label.textContent=item.name;head.append(label)}
+      const tag=document.createElement('span');tag.className='tag';tag.append(bilingual(item.area?.en,item.area?.bn));head.append(tag);
+      const h=document.createElement('h3');
+      if(/^https:\/\//i.test(item.profileUrl||'')){const a=document.createElement('a');a.className='ch-profile';a.href=item.profileUrl;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.name;const arrow=document.createElement('span');arrow.className='ch-external';arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';a.append(arrow);h.append(a)}else h.textContent=item.name;
+      const p=document.createElement('p');p.className='ch-address';const addr=document.createElement('span');addr.textContent=item.address||'';p.append(chIcon('📍'),addr);
+      const hours=document.createElement('div');hours.className='ch-hours';const details=document.createElement('div');const ht=document.createElement('div');ht.className='ch-detail-label';ht.append(bilingual('Visiting hours','রোগী দেখার সময়'));const hp=document.createElement('p');hp.append(bilingual(item.hours?.en,item.hours?.bn));details.append(ht,hp);hours.append(chIcon('◷'),details);
+      const appointment=document.createElement('div');appointment.className='ch-appointment';const at=document.createElement('div');at.className='ch-detail-label';at.append(bilingual('Appointment','অ্যাপয়েন্টমেন্ট'));
+      const phones=document.createElement('div');phones.className='calls ch-phones';
+      const actions=document.createElement('div');actions.className='calls ch-actions';
+      const links=Array.isArray(item.links)?item.links:[];
+      for(const link of links){
+        const href=String(link.url||'').trim();
+        if(/^tel:[+0-9() -]+$/i.test(href)){const a=makeLink(href,String(link.label||href.slice(4)).replace(/^📞\s*/,''),'☎');a.classList.add('ch-phone');phones.append(a)}
+        else if(/^https:\/\/(?:www\.)?wa\.me\//i.test(href)){actions.append(makeLink(href,'WhatsApp','💬'))}
+        else if(/^https:\/\/(?:maps\.app\.goo\.gl|(?:www\.)?google\.[a-z.]+\/maps)(?:\/|\?|$)/i.test(href)){actions.append(makeLink(href,'Directions','↗','দিকনির্দেশ'))}
+      }
+      appointment.append(at,phones);c.append(head,h,p,hours,appointment,actions);frag.append(c);
     }
+    grid.replaceChildren(frag);
   }
   async function updateExpertise(){
     const entries=await fetchContent('expertise');

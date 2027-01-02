@@ -30,6 +30,9 @@ content:
     - name: name
       label: Chamber name
       type: string
+    - name: profileUrl
+      label: Doctor profile URL (optional)
+      type: string
     - name: address
       label: Full address
       type: text

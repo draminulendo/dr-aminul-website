@@ -78,3 +78,32 @@
  #faq .faq-list .faq-item[open]{grid-column:1/-1}
 }
 @media(max-width:339px){#faq .faq-list{grid-template-columns:1fr}#book .online-options{grid-template-columns:1fr}#book .online .online-options .btn{font-size:14px}}
+
+/* Identical, responsive chamber cards with a clear booking hierarchy. */
+#book>.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px!important;align-items:stretch}
+#book>.grid .card.ch{background:linear-gradient(180deg,#fff 0%,#fff 85%,#f8fbfc 100%)!important;border:1px solid #d9e6ea!important;border-top:4px solid #087f83!important;border-radius:20px!important;padding:22px!important;gap:13px;box-shadow:0 6px 18px #173b4e0c!important;min-width:0}
+#book .ch:hover{box-shadow:0 10px 24px #173b4e17!important}
+#book .ch .chamber-head{min-height:88px;gap:12px;align-items:center;padding:0 0 13px;border-bottom:1px solid #e1edef}
+#book .ch .chamber-logo{width:min(65%,235px)!important;height:70px!important;object-fit:contain!important;object-position:left center!important;flex:none}
+#book .ch .tag{font-size:11px!important;background:#edf7f6!important;color:#176b6d!important;border-radius:20px!important;padding:6px 10px!important;max-width:36%;letter-spacing:.035em}
+#book .ch h3{font-size:clamp(18px,2.1vw,21px)!important;line-height:1.3!important;color:#123d4b!important;min-height:1.3em}
+#book .ch h3 .ch-profile{color:inherit;text-decoration:underline;text-decoration-color:#76b9b8;text-decoration-thickness:1px;text-underline-offset:4px}
+#book .ch h3 .ch-profile:hover{color:#087f83;text-decoration-thickness:2px}
+#book .ch .ch-external{display:inline-block;color:#087f83;font-size:.8em;margin-left:6px}
+#book .ch .ch-address{display:flex;align-items:flex-start;gap:8px;flex:1;font-size:14px;line-height:1.55;min-height:44px}
+#book .ch .ch-icon{flex:none;line-height:1.1;font-size:16px}
+#book .ch .ch-hours{display:flex;align-items:center;gap:10px;background:#eaf6f5!important;border:1px solid #d4ece8;border-radius:12px;padding:10px 12px;color:#165e64;min-height:58px!important}
+#book .ch .ch-hours>.ch-icon{display:grid;place-items:center;background:white;border-radius:9px;height:32px;width:32px;color:#087f83;font-size:23px}
+#book .ch .ch-detail-label{color:#466773;font-size:12px;font-weight:650;line-height:1.4;margin-bottom:3px}
+#book .ch .ch-hours p{font-size:15px;line-height:1.4;color:#0b575d!important;font-weight:750}
+#book .ch .ch-appointment{display:flex;flex-direction:column;gap:4px}
+#book .ch .ch-phones,#book .ch .ch-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important;width:100%}
+#book .ch .ch-phones .call:only-child{grid-column:1/-1}
+#book .ch .call{min-width:0;min-height:45px!important;display:flex!important;gap:7px;justify-content:center;align-items:center;text-align:center;font-size:13px!important;font-weight:700;white-space:nowrap;padding:9px 7px!important;border-radius:10px!important}
+#book .ch .ch-phone{background:#0d6f77!important;border-color:#0d6f77!important;color:#fff!important;font-variant-numeric:tabular-nums}
+#book .ch .ch-actions .call{background:#f2f6fb!important;border-color:#d8e4ee!important;color:#2d536f!important}
+#book .ch .ch-actions .call[href*="wa.me"]{background:#e7f7ed!important;border-color:#c7e9d6!important;color:#14613c!important}
+#book .ch .call:hover{filter:brightness(.96)}
+#book .ch a:focus-visible{outline:3px solid #209e9e;outline-offset:3px}
+@media(max-width:700px){#book>.grid{grid-template-columns:1fr!important;gap:14px!important}#book>.grid .card.ch{padding:16px!important;gap:11px}#book .ch .chamber-head{min-height:76px;padding-bottom:10px}#book .ch .chamber-logo{height:60px!important}#book .ch .ch-address{min-height:0}#book .ch .tag{padding:5px 8px!important}}
+@media(max-width:350px){#book .ch .ch-phones{grid-template-columns:1fr}#book .ch .ch-actions .call{font-size:12px!important}}
